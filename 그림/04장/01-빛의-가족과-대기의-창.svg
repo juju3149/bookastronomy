@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">빛의 가족과 대기의 창</title><desc id="d">파장에 따른 전자기파의 이름과 지구 대기를 통과하는 정도</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">눈에 보이는 빛은 큰 가족의 막내 하나</text>
+<rect x="60.0" y="105" width="55.7" height="54" fill="#6b55b0"/>
+<text x="88" y="138" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">감마선</text>
+<rect x="115.7" y="105" width="183.9" height="54" fill="#5b7fc7"/>
+<text x="208" y="138" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">X선</text>
+<rect x="299.6" y="105" width="72.5" height="54" fill="#8a6fd0"/>
+<text x="336" y="138" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">자외선</text>
+<rect x="385.7" y="105" width="175.8" height="54" fill="#c0492f"/>
+<text x="474" y="138" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">적외선</text>
+<rect x="561.4" y="105" width="167.1" height="54" fill="#d98324"/>
+<text x="645" y="138" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">마이크로파</text>
+<rect x="728.6" y="105" width="111.4" height="54" fill="#8a7a4a"/>
+<text x="784" y="138" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">전파</text>
+<rect x="372.11" y="97" width="2.66" height="70" fill="#5a3fc0"/>
+<rect x="374.37" y="97" width="2.66" height="70" fill="#2f6fd8"/>
+<rect x="376.62" y="97" width="2.66" height="70" fill="#29a36a"/>
+<rect x="378.88" y="97" width="2.66" height="70" fill="#e5c21f"/>
+<rect x="381.14" y="97" width="2.66" height="70" fill="#e0762a"/>
+<rect x="383.39" y="97" width="2.66" height="70" fill="#cf3a2c"/>
+<line x1="378.7" y1="95.0" x2="378.7" y2="81.0" stroke="#33475b" stroke-width="1.6"/>
+<text x="379" y="75" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">보이는 빛(400~700 nm)</text>
+<line x1="115.7" y1="159.0" x2="115.7" y2="167.0" stroke="#51606e" stroke-width="1.4"/>
+<text x="116" y="185" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">0.01 nm</text>
+<line x1="227.1" y1="159.0" x2="227.1" y2="167.0" stroke="#51606e" stroke-width="1.4"/>
+<text x="227" y="185" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1 nm</text>
+<line x1="338.6" y1="159.0" x2="338.6" y2="167.0" stroke="#51606e" stroke-width="1.4"/>
+<text x="339" y="185" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">100 nm</text>
+<line x1="394.3" y1="159.0" x2="394.3" y2="167.0" stroke="#51606e" stroke-width="1.4"/>
+<text x="394" y="185" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1 μm</text>
+<line x1="561.4" y1="159.0" x2="561.4" y2="167.0" stroke="#51606e" stroke-width="1.4"/>
+<text x="561" y="185" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1 mm</text>
+<line x1="728.6" y1="159.0" x2="728.6" y2="167.0" stroke="#51606e" stroke-width="1.4"/>
+<text x="729" y="185" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1 m</text>
+<line x1="840.0" y1="159.0" x2="840.0" y2="167.0" stroke="#51606e" stroke-width="1.4"/>
+<text x="840" y="185" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">100 m</text>
+<text x="60" y="222" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">땅까지 닿는 정도</text>
+<rect x="60.0" y="240" width="780.0" height="160" fill="#33475b"/>
+<path d="M60.0 400.0L363.6 400.0L367.5 348.9L372.0 294.9L380.4 280.3L391.5 283.2L397.1 348.9L399.9 297.8L405.4 356.2L408.2 290.5L416.6 378.1L424.9 305.1L436.1 385.4L447.2 319.7L455.6 327.0L463.9 392.7L539.1 400.0L558.6 378.1L572.6 327.0L586.5 356.2L600.4 275.9L617.1 254.0L784.3 254.0L795.4 327.0L803.8 400.0L840.0 400.0L840.0 400L60.0 400Z" fill="#bfe0f5"/>
+<text x="227" y="328" font-size="17" fill="#fff" text-anchor="middle" font-weight="700">공기가 막는다</text>
+<text x="503" y="318" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">거의 막힌다</text>
+<text x="701" y="340" font-size="18" fill="#1f4e79" text-anchor="middle" font-weight="700">전파의 창</text>
+<text x="381" y="424" font-size="16" fill="#1f4e79" text-anchor="middle" font-weight="700">빛의 창</text>
+<text x="837" y="318" font-size="14" fill="#fff" text-anchor="end" font-weight="700">막힘</text>
+<text x="227" y="462" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">X선과 감마선은</text>
+<text x="227" y="483" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">우주로 나가야 본다</text>
+<text x="472" y="462" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">적외선은 높고 마른 산이나</text>
+<text x="472" y="483" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">우주에서 본다</text>
+<text x="701" y="462" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">전파는 낮에도</text>
+<text x="701" y="483" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">구름이 껴도 받는다</text>
+<text x="450" y="536" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 파장은 오른쪽으로 갈수록 길어지고, 눈금 한 칸마다 크게 뛴다. 통과하는 정도는 대략의 모습이다.</text>
+</svg>

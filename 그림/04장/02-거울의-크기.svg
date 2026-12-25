@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">거울의 크기 견주기</title><desc id="d">사람과 여러 망원경 거울의 지름을 같은 자로 그린 그림</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">거울은 빛을 받는 양동이: 같은 자로 그린 크기</text>
+<circle cx="80.0" cy="393.2" r="6.8" fill="#5b9bd5" stroke="#33475b" stroke-width="1.2" fill-opacity=".75"/>
+<circle cx="140.0" cy="390.9" r="9.1" fill="#7a8fb0" stroke="#33475b" stroke-width="1.2" fill-opacity=".75"/>
+<circle cx="205.0" cy="375.3" r="24.7" fill="#e3a72f" stroke="#33475b" stroke-width="1.2" fill-opacity=".75"/>
+<circle cx="300.0" cy="360.5" r="39.5" fill="#5b9bd5" stroke="#33475b" stroke-width="1.2" fill-opacity=".75"/>
+<circle cx="460.0" cy="303.5" r="96.5" fill="#2a7a52" stroke="#33475b" stroke-width="1.2" fill-opacity=".75"/>
+<circle cx="725.0" cy="251.8" r="148.2" fill="#6b55b0" stroke="#33475b" stroke-width="1.2" fill-opacity=".75"/>
+<line x1="30.0" y1="400.0" x2="880.0" y2="400.0" stroke="#33475b" stroke-width="2"/>
+<circle cx="32.0" cy="389.3" r="2.2" fill="#22313f" stroke="none" stroke-width="0" />
+<line x1="32.0" y1="391.1" x2="32.0" y2="396.0" stroke="#22313f" stroke-width="2.6"/>
+<text x="32" y="380" font-size="14" fill="#22313f" text-anchor="middle" font-weight="400">사람</text>
+<text x="80" y="430" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">보현산</text>
+<text x="80" y="449" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="400">6만 6천 배</text>
+<line x1="140.0" y1="404.0" x2="140.0" y2="458.0" stroke="#9aa7b5" stroke-width="1.2" stroke-dasharray="3 4"/>
+<text x="140" y="474" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">허블</text>
+<text x="140" y="493" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="400">12만 배</text>
+<text x="205" y="430" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">웹</text>
+<text x="205" y="449" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="400">86만 배</text>
+<line x1="300.0" y1="404.0" x2="300.0" y2="458.0" stroke="#9aa7b5" stroke-width="1.2" stroke-dasharray="3 4"/>
+<text x="300" y="474" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">카나리아</text>
+<text x="300" y="493" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="400">220만 배</text>
+<text x="460" y="430" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">거대마젤란(공사 중)</text>
+<text x="460" y="449" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="400">1,300만 배</text>
+<text x="725" y="430" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">유럽 ELT(공사 중)</text>
+<text x="725" y="449" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="400">3,100만 배</text>
+<text x="450" y="522" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">빨간 글씨는 어두운 데 익은 눈동자(7mm)보다 빛을 몇 배 모으는지 지름으로만 셈한 값이다.</text>
+<text x="450" y="545" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">조각 거울 사이의 틈과 가운데 구멍은 셈에 넣지 않았다. 지름은 천문대와 기관 자료.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">파장이 길면 망원경이 커야 한다</title><desc id="d">파장과 지름에 따라 나눌 수 있는 각도</desc>
+<rect width="900" height="640" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">파장이 길수록 망원경은 커야 한다</text>
+<rect x="130" y="80" width="720" height="460" fill="#f6f9fc" stroke="#9aa7b5"/>
+<line x1="130.0" y1="540.0" x2="850.0" y2="540.0" stroke="#dfe6ee" stroke-width="1"/>
+<text x="120" y="545" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">1mm</text>
+<line x1="130.0" y1="414.5" x2="850.0" y2="414.5" stroke="#dfe6ee" stroke-width="1"/>
+<text x="120" y="420" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">1m</text>
+<line x1="130.0" y1="289.1" x2="850.0" y2="289.1" stroke="#dfe6ee" stroke-width="1"/>
+<text x="120" y="294" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">1km</text>
+<line x1="130.0" y1="163.6" x2="850.0" y2="163.6" stroke="#dfe6ee" stroke-width="1"/>
+<text x="120" y="169" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">1,000km</text>
+<line x1="232.9" y1="80.0" x2="232.9" y2="540.0" stroke="#dfe6ee" stroke-width="1"/>
+<text x="233" y="560" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1 μm</text>
+<line x1="541.4" y1="80.0" x2="541.4" y2="540.0" stroke="#dfe6ee" stroke-width="1"/>
+<text x="541" y="560" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1 mm</text>
+<line x1="747.1" y1="80.0" x2="747.1" y2="540.0" stroke="#dfe6ee" stroke-width="1"/>
+<text x="747" y="560" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">10 cm</text>
+<text x="490" y="584" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">빛의 파장(오른쪽으로 갈수록 길다)</text>
+<text x="28" y="64" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">망원경의 지름</text>
+<line x1="130.0" y1="555.8" x2="850.0" y2="263.1" stroke="#c0492f" stroke-width="2.2" stroke-dasharray="8 5"/>
+<text x="385" y="444" font-size="15" font-weight="700" fill="#c0492f" text-anchor="middle" transform="rotate(-22.1 385 444)">눈의 한계(1분각)</text>
+<line x1="130.0" y1="481.4" x2="850.0" y2="188.7" stroke="#2a7a52" stroke-width="2.2" stroke-dasharray="8 5"/>
+<text x="385" y="370" font-size="15" font-weight="700" fill="#2a7a52" text-anchor="middle" transform="rotate(-22.1 385 370)">1초각</text>
+<line x1="130.0" y1="356.0" x2="808.8" y2="80.0" stroke="#6b55b0" stroke-width="2.2" stroke-dasharray="8 5"/>
+<text x="385" y="244" font-size="15" font-weight="700" fill="#6b55b0" text-anchor="middle" transform="rotate(-22.1 385 244)">1,000분의 1초각</text>
+<circle cx="206.2" cy="504.7" r="7.0" fill="#22313f" stroke="none" stroke-width="0" />
+<text x="206" y="491" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">사람의 눈동자</text>
+<circle cx="206.2" cy="403.9" r="7.0" fill="#22313f" stroke="none" stroke-width="0" />
+<text x="202" y="390" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">보현산 1.8m</text>
+<circle cx="263.8" cy="380.6" r="7.0" fill="#22313f" stroke="none" stroke-width="0" />
+<text x="276" y="375" font-size="15" fill="#22313f" text-anchor="start" font-weight="700">웹 6.5m</text>
+<circle cx="780.3" cy="301.7" r="7.0" fill="#22313f" stroke="none" stroke-width="0" />
+<text x="784" y="332" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">FAST 500m(중국)</text>
+<circle cx="578.6" cy="172.9" r="7.0" fill="#22313f" stroke="none" stroke-width="0" />
+<text x="589" y="195" font-size="15" fill="#22313f" text-anchor="start" font-weight="700">한국우주전파관측망 600km</text>
+<circle cx="553.1" cy="117.4" r="7.0" fill="#22313f" stroke="none" stroke-width="0" />
+<text x="547" y="103" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">사건지평선망원경, 지구 크기</text>
+<text x="450" y="612" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">점이 위에 있을수록, 왼쪽에 있을수록 더 잘게 본다. 점선은 같은 각도를 나누는 자리다(계산). 전파 쪽은 수소의 21cm 등.</text>
+</svg>

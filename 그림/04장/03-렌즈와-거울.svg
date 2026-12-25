@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">렌즈와 거울</title><desc id="d">렌즈는 색마다 모이는 자리가 다르고 거울은 같다</desc>
+<rect width="900" height="600" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">렌즈는 색을 흩고, 거울은 흩지 않는다</text>
+<text x="40" y="82" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">굴절 망원경: 렌즈로 꺾는다</text>
+<path d="M230 103Q264 175 230 247Q196 175 230 103Z" fill="#cfe5f7" stroke="#1f6fb2" stroke-width="2.5"/>
+<line x1="50.0" y1="119.0" x2="211.0" y2="119.0" stroke="#e0a800" stroke-width="3"/>
+<polygon points="218.0,119.0 203.5,123.6 203.5,114.4" fill="#e0a800"/>
+<line x1="230.0" y1="119.0" x2="480.0" y2="175.0" stroke="#2f6fd8" stroke-width="2.4"/>
+<line x1="480.0" y1="175.0" x2="640.0" y2="210.8" stroke="#2f6fd8" stroke-width="1.1" stroke-dasharray="4 4"/>
+<line x1="230.0" y1="119.0" x2="530.0" y2="175.0" stroke="#29a36a" stroke-width="2.4"/>
+<line x1="530.0" y1="175.0" x2="640.0" y2="195.5" stroke="#29a36a" stroke-width="1.1" stroke-dasharray="4 4"/>
+<line x1="230.0" y1="119.0" x2="585.0" y2="175.0" stroke="#cf3a2c" stroke-width="2.4"/>
+<line x1="585.0" y1="175.0" x2="640.0" y2="183.7" stroke="#cf3a2c" stroke-width="1.1" stroke-dasharray="4 4"/>
+<line x1="50.0" y1="231.0" x2="211.0" y2="231.0" stroke="#e0a800" stroke-width="3"/>
+<polygon points="218.0,231.0 203.5,235.6 203.5,226.4" fill="#e0a800"/>
+<line x1="230.0" y1="231.0" x2="480.0" y2="175.0" stroke="#2f6fd8" stroke-width="2.4"/>
+<line x1="480.0" y1="175.0" x2="640.0" y2="139.2" stroke="#2f6fd8" stroke-width="1.1" stroke-dasharray="4 4"/>
+<line x1="230.0" y1="231.0" x2="530.0" y2="175.0" stroke="#29a36a" stroke-width="2.4"/>
+<line x1="530.0" y1="175.0" x2="640.0" y2="154.5" stroke="#29a36a" stroke-width="1.1" stroke-dasharray="4 4"/>
+<line x1="230.0" y1="231.0" x2="585.0" y2="175.0" stroke="#cf3a2c" stroke-width="2.4"/>
+<line x1="585.0" y1="175.0" x2="640.0" y2="166.3" stroke="#cf3a2c" stroke-width="1.1" stroke-dasharray="4 4"/>
+<circle cx="480.0" cy="175.0" r="5.0" fill="#2f6fd8" stroke="none" stroke-width="0" />
+<line x1="480.0" y1="168.0" x2="480.0" y2="143.0" stroke="#2f6fd8" stroke-width="1"/>
+<text x="480" y="137" font-size="15" fill="#2f6fd8" text-anchor="middle" font-weight="700">파랑</text>
+<circle cx="530.0" cy="175.0" r="5.0" fill="#29a36a" stroke="none" stroke-width="0" />
+<line x1="530.0" y1="168.0" x2="530.0" y2="125.0" stroke="#29a36a" stroke-width="1"/>
+<text x="530" y="119" font-size="15" fill="#29a36a" text-anchor="middle" font-weight="700">초록</text>
+<circle cx="585.0" cy="175.0" r="5.0" fill="#cf3a2c" stroke="none" stroke-width="0" />
+<line x1="585.0" y1="168.0" x2="585.0" y2="143.0" stroke="#cf3a2c" stroke-width="1"/>
+<text x="585" y="137" font-size="15" fill="#cf3a2c" text-anchor="middle" font-weight="700">빨강</text>
+<text x="765" y="155" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">색마다 모이는</text>
+<text x="765" y="177" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">자리가 다르다</text>
+<text x="765" y="203" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="400">→ 테두리에 색이 번진다</text>
+<line x1="40.0" y1="290.0" x2="860.0" y2="290.0" stroke="#d5dce4" stroke-width="1.5"/>
+<text x="40" y="326" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">반사 망원경: 거울로 되돌린다(뉴턴식)</text>
+<path d="M610 362Q632 440 610 518L634 518Q650 440 634 362Z" fill="#8a98a8" stroke="#33475b" stroke-width="2"/>
+<text x="680" y="534" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">오목 거울</text>
+<line x1="60.0" y1="378.0" x2="607.0" y2="378.0" stroke="#e0a800" stroke-width="3"/>
+<polygon points="614.0,378.0 599.5,382.6 599.5,373.4" fill="#e0a800"/>
+<line x1="616.0" y1="378.0" x2="287.5" y2="427.5" stroke="#e0a800" stroke-width="2.6"/>
+<line x1="287.5" y1="427.5" x2="300.0" y2="345.0" stroke="#e0a800" stroke-width="2.6"/>
+<line x1="60.0" y1="502.0" x2="607.0" y2="502.0" stroke="#e0a800" stroke-width="3"/>
+<polygon points="614.0,502.0 599.5,506.6 599.5,497.4" fill="#e0a800"/>
+<line x1="616.0" y1="502.0" x2="316.9" y2="456.9" stroke="#e0a800" stroke-width="2.6"/>
+<line x1="316.9" y1="456.9" x2="300.0" y2="345.0" stroke="#e0a800" stroke-width="2.6"/>
+<line x1="270.0" y1="410.0" x2="330.0" y2="470.0" stroke="#33475b" stroke-width="6"/>
+<text x="256" y="482" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">작은 평면 거울</text>
+<circle cx="300.0" cy="345.0" r="5.0" fill="#c0492f" stroke="none" stroke-width="0" />
+<text x="286" y="352" font-size="16" fill="#c0392b" text-anchor="end" font-weight="700">모든 색이 한 점에</text>
+<text x="765" y="420" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">빛은 거울의 앞면에만</text>
+<text x="765" y="442" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">닿는다 → 색이 안 번지고</text>
+<text x="765" y="464" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">뒤를 받칠 수 있다</text>
+<text x="450" y="582" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 꺾이는 정도를 크게 과장했다.</text>
+</svg>
