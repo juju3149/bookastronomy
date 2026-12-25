@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">옛 일식이 알려 주는 지구의 자전</title><desc id="d">지금 빠르기로 되돌려 계산하면 일식의 자리가 약 51도 서쪽으로 어긋난다</desc>
+<rect width="900" height="520" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="23" fill="#22313f" text-anchor="middle" font-weight="700">시계를 거꾸로 돌리면 일식이 엉뚱한 곳에 생긴다</text>
+<circle cx="215.0" cy="245.0" r="115.0" fill="#cfe5f7" stroke="#1f6fb2" stroke-width="3" />
+<circle cx="215.0" cy="245.0" r="4.0" fill="#33475b" stroke="none" stroke-width="0" />
+<text x="201" y="250" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">북극</text>
+<text x="215" y="92" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">지금의 빠르기로 되돌리면</text>
+<text x="215" y="400" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">그림자가 바빌론에서 약 51도 서쪽에 떨어진다</text>
+<path d="M405 231L324 241L324 249L405 259Z" fill="#33475b" opacity=".6"/>
+<text x="376" y="223" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">달 그림자</text>
+<line x1="215.0" y1="245.0" x2="278.6" y2="166.5" stroke="#c0492f" stroke-width="1.5" stroke-dasharray="4 5"/>
+<line x1="215.0" y1="245.0" x2="322.0" y2="245.0" stroke="#c0492f" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M260 245A45 45 0 0 0 243.3 210.0" fill="none" stroke="#c0492f" stroke-width="2.5"/>
+<text x="287" y="219" font-size="15" fill="#c0492f" text-anchor="middle" font-weight="700">51도</text>
+<text x="265" y="169" font-size="16" fill="#c0392b" text-anchor="end" font-weight="700">바빌론</text>
+<circle cx="278.6" cy="166.5" r="8.0" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="645.0" cy="245.0" r="115.0" fill="#cfe5f7" stroke="#1f6fb2" stroke-width="3" />
+<circle cx="645.0" cy="245.0" r="4.0" fill="#33475b" stroke="none" stroke-width="0" />
+<text x="631" y="250" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">북극</text>
+<text x="645" y="92" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">기록에 남은 하늘</text>
+<text x="645" y="400" font-size="16" fill="#2a7a52" text-anchor="middle" font-weight="700">그림자가 바빌론을 지났다</text>
+<path d="M835 231L754 241L754 249L835 259Z" fill="#33475b" opacity=".6"/>
+<text x="806" y="223" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">달 그림자</text>
+<text x="732" y="251" font-size="16" fill="#c0392b" text-anchor="end" font-weight="700">바빌론</text>
+<circle cx="746.0" cy="245.0" r="8.0" fill="#c0392b" stroke="none" stroke-width="0" />
+<text x="450" y="452" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">어긋남 약 12,200초(3시간 23분)는 지구가 그동안 천천히 느려졌다는 증거다.</text>
+<text x="450" y="502" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">북극 쪽에서 내려다본 개념도. 기원전 136년 바빌론의 개기일식 기록과 추정식으로 계산한 각도다.</text>
+</svg>

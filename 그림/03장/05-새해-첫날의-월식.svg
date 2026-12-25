@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">2029년 1월 1일 새벽의 개기월식</title><desc id="d">지구의 그림자를 지나가는 달</desc>
+<rect width="900" height="560" rx="14" fill="#0f1b33"/>
+<text x="450" y="38" font-size="23" fill="#f4f7ff" text-anchor="middle" font-weight="700">2029년 1월 1일 새벽, 지구의 그림자를 지나는 달</text>
+<circle cx="450.0" cy="290.0" r="238.4" fill="#1c2b4d" stroke="none" stroke-width="0" />
+<circle cx="450.0" cy="290.0" r="135.4" fill="#4a1f1a" stroke="#c0705a" stroke-width="1.5" />
+<line x1="731.9" y1="202.1" x2="156.2" y2="259.5" stroke="#6f8fcc" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="618.7" cy="213.3" r="50.1" fill="#f6efcf" stroke="#fff" stroke-width="1.2" />
+<text x="619" y="131" font-size="16" fill="#ffd873" text-anchor="middle" font-weight="700">00:07</text>
+<text x="619" y="150" font-size="14" fill="#f4f7ff" text-anchor="middle" font-weight="400">부분식 시작</text>
+<circle cx="504.2" cy="224.8" r="50.1" fill="#c0553a" stroke="#fff" stroke-width="1.2" />
+<text x="504" y="297" font-size="16" fill="#ffd873" text-anchor="middle" font-weight="700">01:16</text>
+<text x="504" y="316" font-size="14" fill="#f4f7ff" text-anchor="middle" font-weight="400">전부 가려짐</text>
+<circle cx="444.4" cy="230.7" r="50.1" fill="#c0553a" stroke="#fff" stroke-width="1.2" />
+<text x="444" y="123" font-size="16" fill="#ffd873" text-anchor="middle" font-weight="700">01:52</text>
+<text x="444" y="142" font-size="14" fill="#f4f7ff" text-anchor="middle" font-weight="400">한가운데</text>
+<circle cx="384.3" cy="236.7" r="50.1" fill="#c0553a" stroke="#fff" stroke-width="1.2" />
+<text x="384" y="309" font-size="16" fill="#ffd873" text-anchor="middle" font-weight="700">02:28</text>
+<text x="384" y="328" font-size="14" fill="#f4f7ff" text-anchor="middle" font-weight="400">빛이 돌아옴</text>
+<circle cx="269.5" cy="248.2" r="50.1" fill="#f6efcf" stroke="#fff" stroke-width="1.2" />
+<text x="270" y="166" font-size="16" fill="#ffd873" text-anchor="middle" font-weight="700">03:37</text>
+<text x="270" y="185" font-size="14" fill="#f4f7ff" text-anchor="middle" font-weight="400">부분식 끝</text>
+<text x="450" y="411" font-size="15" fill="#f0b8a6" text-anchor="middle" font-weight="400">본그림자</text>
+<text x="450" y="514" font-size="15" fill="#9fb4d8" text-anchor="middle" font-weight="400">반그림자</text>
+<text x="450" y="548" font-size="14" fill="#9fb4d8" text-anchor="middle" font-weight="400">한국 시각. 시각과 그림자의 크기는 NASA 월식 예보 자료, 달의 자리는 계산. 북쪽이 위다.</text>
+</svg>
