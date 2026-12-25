@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">윤달이 생기는 까닭</title><desc id="d">2028년 음력 달과 중기를 나란히 놓으면 중기가 없는 달이 생긴다</desc>
+<rect width="900" height="430" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">중기가 없는 달이 윤달이 된다 (2028년)</text>
+<rect x="42.0" y="230" width="135.0" height="70" rx="8" fill="#e3f0fa" stroke="#1f6fb2" stroke-width="2"/>
+<text x="109" y="260" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">음력 3월</text>
+<text x="109" y="284" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">30일</text>
+<rect x="181.0" y="230" width="130.4" height="70" rx="8" fill="#e3f0fa" stroke="#1f6fb2" stroke-width="2"/>
+<text x="246" y="260" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">음력 4월</text>
+<text x="246" y="284" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">29일</text>
+<rect x="315.3" y="230" width="135.0" height="70" rx="8" fill="#e3f0fa" stroke="#1f6fb2" stroke-width="2"/>
+<text x="383" y="260" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">음력 5월</text>
+<text x="383" y="284" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">30일</text>
+<rect x="454.3" y="230" width="130.4" height="70" rx="8" fill="#fde3dd" stroke="#c0492f" stroke-width="2"/>
+<text x="519" y="260" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">음력 윤5월</text>
+<text x="519" y="284" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">29일</text>
+<rect x="588.7" y="230" width="130.4" height="70" rx="8" fill="#e3f0fa" stroke="#1f6fb2" stroke-width="2"/>
+<text x="654" y="260" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">음력 6월</text>
+<text x="654" y="284" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">29일</text>
+<rect x="723.0" y="230" width="135.0" height="70" rx="8" fill="#e3f0fa" stroke="#1f6fb2" stroke-width="2"/>
+<text x="791" y="260" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">음력 7월</text>
+<text x="791" y="284" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">30일</text>
+<circle cx="155.5" cy="150.0" r="8.0" fill="#f7c948" stroke="#d99a00" stroke-width="2" />
+<line x1="155.5" y1="160.0" x2="155.5" y2="228.0" stroke="#d99a00" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="155" y="108" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">곡우</text>
+<text x="155" y="131" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">4월 19일</text>
+<circle cx="298.9" cy="150.0" r="8.0" fill="#f7c948" stroke="#d99a00" stroke-width="2" />
+<line x1="298.9" y1="160.0" x2="298.9" y2="228.0" stroke="#d99a00" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="299" y="108" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">소만</text>
+<text x="299" y="131" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">5월 20일</text>
+<circle cx="444.0" cy="150.0" r="8.0" fill="#f7c948" stroke="#d99a00" stroke-width="2" />
+<line x1="444.0" y1="160.0" x2="444.0" y2="228.0" stroke="#d99a00" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="444" y="108" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">하지</text>
+<text x="444" y="131" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">6월 21일</text>
+<circle cx="589.7" cy="150.0" r="8.0" fill="#f7c948" stroke="#d99a00" stroke-width="2" />
+<line x1="589.7" y1="160.0" x2="589.7" y2="228.0" stroke="#d99a00" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="590" y="108" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">대서</text>
+<text x="590" y="131" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">7월 22일</text>
+<circle cx="734.7" cy="150.0" r="8.0" fill="#f7c948" stroke="#d99a00" stroke-width="2" />
+<line x1="734.7" y1="160.0" x2="734.7" y2="228.0" stroke="#d99a00" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="735" y="108" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">처서</text>
+<text x="735" y="131" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">8월 22일</text>
+<text x="44" y="80" font-size="16" fill="#a87400" text-anchor="start" font-weight="700">태양이 정하는 중기(약 30.4일 간격)</text>
+<text x="44" y="334" font-size="16" fill="#1f6fb2" text-anchor="start" font-weight="700">달이 정하는 음력 달(29일 또는 30일)</text>
+<text x="519" y="366" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">중기가 하나도 들지 않는다</text>
+<text x="450" y="408" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">계산한 그림. 칸의 너비는 날수에 맞췄다.</text>
+</svg>

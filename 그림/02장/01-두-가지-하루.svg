@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">태양일과 항성일</title><desc id="d">지구가 한 바퀴 돌아도 공전 때문에 약 1도를 더 돌아야 태양이 다시 남쪽에 온다</desc>
+<rect width="900" height="520" rx="14" fill="#ffffff"/>
+<text x="450" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">한 바퀴 돌았는데 하루가 안 끝난다</text>
+<circle cx="110.0" cy="270.0" r="46.0" fill="#f7c948" stroke="#d99a00" stroke-width="3" />
+<text x="110" y="276" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">태양</text>
+<path d="M560 410Q660 270 560 130" fill="none" stroke="#9aa7b5" stroke-width="2" stroke-dasharray="7 6"/>
+<polygon points="550.7,116.7 563.0,125.8 555.6,131.2" fill="#9aa7b5"/>
+<line x1="156.0" y1="278.0" x2="542.3" y2="382.4" stroke="#e0b030" stroke-width="2" stroke-dasharray="4 6"/>
+<line x1="156.0" y1="262.0" x2="540.3" y2="158.1" stroke="#e0b030" stroke-width="2" stroke-dasharray="4 6"/>
+<circle cx="610.0" cy="400.0" r="34.0" fill="#cfe5f7" stroke="#1f6fb2" stroke-width="3" />
+<line x1="577.1" y1="391.4" x2="550.0" y2="384.4" stroke="#c0392b" stroke-width="5"/>
+<circle cx="546.1" cy="383.4" r="7.0" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="610.0" cy="140.0" r="34.0" fill="#cfe5f7" stroke="#1f6fb2" stroke-width="3" />
+<line x1="577.1" y1="131.4" x2="550.0" y2="124.4" stroke="#c9a39d" stroke-width="5"/>
+<circle cx="546.1" cy="123.4" r="7.0" fill="#c9a39d" stroke="none" stroke-width="0" />
+<line x1="577.1" y1="148.6" x2="550.0" y2="155.6" stroke="#c0392b" stroke-width="5"/>
+<circle cx="546.1" cy="156.6" r="7.0" fill="#c0392b" stroke="none" stroke-width="0" />
+<text x="666" y="396" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">첫날 정오</text>
+<text x="666" y="420" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">태양이 정남쪽</text>
+<text x="666" y="106" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">23시간 56분 뒤(연한 막대)</text>
+<text x="666" y="129" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">별은 제자리, 태양은 아직</text>
+<text x="666" y="162" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">24시간 뒤(붉은 막대)</text>
+<text x="666" y="185" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">약 1도 더 돌아 다시 정오</text>
+<text x="450" y="498" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">북극 쪽에서 내려다본 개념도. 하루의 이동 각도를 크게 부풀렸고, 크기와 거리의 비율도 실제와 다르다.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">계절이 생기는 까닭</title><desc id="d">하지와 동지에 기울어진 지구에 햇빛이 드는 각도</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">기울기는 그대로, 햇빛의 각도가 바뀐다</text>
+<circle cx="450.0" cy="235.0" r="44.0" fill="#f7c948" stroke="#d99a00" stroke-width="3" />
+<text x="450" y="241" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">태양</text>
+<circle cx="190.0" cy="235.0" r="88.0" fill="#cfe5f7" stroke="#1f6fb2" stroke-width="3" />
+<path d="M190 147A88 88 0 0 0 190 323Z" fill="#33475b" opacity="0.35"/>
+<line x1="141.5" y1="346.9" x2="238.5" y2="123.1" stroke="#c0492f" stroke-width="3"/>
+<text x="247" y="117" font-size="15" fill="#c0492f" text-anchor="start" font-weight="400">자전축</text>
+<line x1="109.3" y1="200.0" x2="270.7" y2="270.0" stroke="#5a8f5a" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="275.3" cy="213.5" r="8.0" fill="#c0392b" stroke="#fff" stroke-width="2" />
+<line x1="398.0" y1="213.5" x2="294.3" y2="213.5" stroke="#e0a010" stroke-width="3"/>
+<polygon points="287.3,213.5 301.9,208.9 301.9,218.1" fill="#e0a010"/>
+<text x="190" y="372" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">하지 무렵(6월)</text>
+<text x="190" y="398" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">서울의 정오 태양 고도 약 76도</text>
+<text x="190" y="422" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">낮 약 14시간 46분</text>
+<circle cx="710.0" cy="235.0" r="88.0" fill="#cfe5f7" stroke="#1f6fb2" stroke-width="3" />
+<path d="M710 147A88 88 0 0 1 710 323Z" fill="#33475b" opacity="0.35"/>
+<line x1="661.5" y1="346.9" x2="758.5" y2="123.1" stroke="#c0492f" stroke-width="3"/>
+<text x="767" y="117" font-size="15" fill="#c0492f" text-anchor="start" font-weight="400">자전축</text>
+<line x1="629.3" y1="200.0" x2="790.7" y2="270.0" stroke="#5a8f5a" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="667.4" cy="158.0" r="8.0" fill="#c0392b" stroke="#fff" stroke-width="2" />
+<line x1="502.0" y1="158.0" x2="648.4" y2="158.0" stroke="#e0a010" stroke-width="3"/>
+<polygon points="655.4,158.0 640.8,162.6 640.8,153.4" fill="#e0a010"/>
+<text x="710" y="372" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">동지 무렵(12월)</text>
+<text x="710" y="398" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">서울의 정오 태양 고도 약 29도</text>
+<text x="710" y="422" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">낮 약 9시간 34분</text>
+<text x="450" y="326" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="400">붉은 점: 정오의 서울</text>
+<text x="450" y="474" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 크기와 거리의 비율은 실제와 다르다. 고도와 낮의 길이는 계산값이다.</text>
+</svg>
