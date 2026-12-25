@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">겨울 밤하늘 지도</title><desc id="d">12월 25일 밤 9시 서울 동남쪽 하늘. 오리온 허리띠에서 시리우스, 알데바란, 좀생이별을 찾는다</desc>
+<rect width="900" height="700" rx="14" fill="#0f1b33"/>
+<text x="450" y="38" font-size="22" fill="#f4f7ff" text-anchor="middle" font-weight="700">허리띠에서 시작하는 겨울 하늘 (12월 25일 밤 9시, 동남쪽)</text>
+<path d="M-167.0 496.0L-126.5 515.1L-86.8 532.3L-48.0 547.6L-9.9 561.4L27.4 573.7L64.1 584.7L100.1 594.4L135.6 602.9L170.6 610.4L205.2 616.8L239.5 622.3L273.4 626.9L307.0 630.5L340.4 633.4L373.7 635.4L406.9 636.6L440.0 637.0L473.1 636.6L506.3 635.4L539.6 633.4L573.0 630.5L606.6 626.9L640.5 622.3L674.8 616.8L709.4 610.4L744.4 602.9L779.9 594.4L815.9 584.7L852.6 573.7L889.9 561.4L928.0 547.6L966.8 532.3L1006.5 515.1L1047.0 496.0L1088.5 474.7L900 700L0 700Z" fill="#26361f" stroke="#7fa36a" stroke-width="2"/>
+<line x1="464.6" y1="351.3" x2="473.2" y2="311.0" stroke="#5f80bd" stroke-width="1.8"/>
+<line x1="473.2" y1="311.0" x2="505.5" y2="313.2" stroke="#5f80bd" stroke-width="1.8"/>
+<line x1="464.6" y1="351.3" x2="535.4" y2="374.8" stroke="#5f80bd" stroke-width="1.8"/>
+<line x1="505.5" y1="313.2" x2="536.2" y2="354.3" stroke="#5f80bd" stroke-width="1.8"/>
+<line x1="536.2" y1="354.3" x2="536.5" y2="364.7" stroke="#5f80bd" stroke-width="1.8"/>
+<line x1="536.5" y1="364.7" x2="535.4" y2="374.8" stroke="#5f80bd" stroke-width="1.8"/>
+<line x1="535.4" y1="374.8" x2="572.0" y2="422.2" stroke="#5f80bd" stroke-width="1.8"/>
+<line x1="536.2" y1="354.3" x2="603.5" y2="366.7" stroke="#5f80bd" stroke-width="1.8"/>
+<line x1="572.0" y1="422.2" x2="603.5" y2="366.7" stroke="#5f80bd" stroke-width="1.8"/>
+<line x1="464.6" y1="351.3" x2="505.5" y2="313.2" stroke="#5f80bd" stroke-width="1.8"/>
+<line x1="209.9" y1="352.9" x2="216.4" y2="388.1" stroke="#5f80bd" stroke-width="1.8"/>
+<line x1="464.6" y1="351.3" x2="545.1" y2="540.3" stroke="#d59be0" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="545.1" y1="540.3" x2="348.1" y2="507.9" stroke="#d59be0" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="348.1" y1="507.9" x2="464.6" y2="351.3" stroke="#d59be0" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="536.0" y1="384.8" x2="543.8" y2="517.4" stroke="#ffd873" stroke-width="2.2" stroke-dasharray="3 5"/>
+<polygon points="544.2,524.4 538.7,510.1 547.9,509.6" fill="#ffd873"/>
+<line x1="533.5" y1="342.6" x2="503.4" y2="215.1" stroke="#ffd873" stroke-width="2.2" stroke-dasharray="3 5"/>
+<polygon points="501.8,208.3 509.6,221.4 500.7,223.5" fill="#ffd873"/>
+<line x1="498.3" y1="182.7" x2="496.6" y2="109.4" stroke="#ffd873" stroke-width="2.2" stroke-dasharray="3 5"/>
+<polygon points="496.5,102.4 501.4,116.9 492.2,117.1" fill="#ffd873"/>
+<circle cx="464.6" cy="351.3" r="6.6" fill="#ffb08a" stroke="none" stroke-width="0" />
+<circle cx="505.5" cy="313.2" r="5.2" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="473.2" cy="311.0" r="2.9" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="536.2" cy="354.3" r="4.4" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="536.5" cy="364.7" r="5.1" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="535.4" cy="374.8" r="4.9" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="572.0" cy="422.2" r="4.6" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="603.5" cy="366.7" r="7.1" fill="#cfe0ff" stroke="none" stroke-width="0" />
+<circle cx="545.1" cy="540.3" r="9.1" fill="#e2ecff" stroke="none" stroke-width="0" />
+<circle cx="348.1" cy="507.9" r="6.7" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="216.4" cy="388.1" r="5.8" fill="#ffdca8" stroke="none" stroke-width="0" />
+<circle cx="209.9" cy="352.9" r="5.2" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="269.5" cy="121.0" r="7.1" fill="#fff0b8" stroke="none" stroke-width="0" />
+<circle cx="498.6" cy="194.7" r="6.1" fill="#ffc48f" stroke="none" stroke-width="0" />
+<circle cx="496.1" cy="86.4" r="2.2" fill="#dfe9ff" stroke="none" stroke-width="0" />
+<circle cx="502.1" cy="82.4" r="2.2" fill="#dfe9ff" stroke="none" stroke-width="0" />
+<circle cx="491.1" cy="81.4" r="2.2" fill="#dfe9ff" stroke="none" stroke-width="0" />
+<circle cx="500.1" cy="91.4" r="2.2" fill="#dfe9ff" stroke="none" stroke-width="0" />
+<circle cx="490.1" cy="90.4" r="2.2" fill="#dfe9ff" stroke="none" stroke-width="0" />
+<circle cx="505.1" cy="89.4" r="2.2" fill="#dfe9ff" stroke="none" stroke-width="0" />
+<text x="561" y="546" font-size="16" fill="#f4f7ff" text-anchor="start" font-weight="700">시리우스</text>
+<text x="334" y="514" font-size="16" fill="#f4f7ff" text-anchor="end" font-weight="400">프로키온</text>
+<text x="202" y="396" font-size="16" fill="#f4f7ff" text-anchor="end" font-weight="400">폴룩스</text>
+<text x="196" y="351" font-size="16" fill="#f4f7ff" text-anchor="end" font-weight="400">카스토르</text>
+<text x="255" y="115" font-size="16" fill="#f4f7ff" text-anchor="end" font-weight="400">카펠라</text>
+<text x="515" y="203" font-size="16" fill="#f4f7ff" text-anchor="start" font-weight="400">알데바란</text>
+<text x="514" y="88" font-size="16" fill="#f4f7ff" text-anchor="start" font-weight="700">좀생이별</text>
+<text x="451" y="345" font-size="16" fill="#f4f7ff" text-anchor="end" font-weight="400">베텔게우스</text>
+<text x="617" y="373" font-size="16" fill="#f4f7ff" text-anchor="start" font-weight="400">리겔</text>
+<text x="554" y="338" font-size="16" fill="#ffd873" text-anchor="start" font-weight="700">오리온의 허리띠</text>
+<text x="447" y="480" font-size="15" fill="#e9c3f1" text-anchor="middle" font-weight="400">겨울철 대삼각형</text>
+<text x="290" y="655" font-size="18" fill="#c8dcb8" text-anchor="middle" font-weight="700">동</text>
+<text x="666" y="644" font-size="18" fill="#c8dcb8" text-anchor="middle" font-weight="700">남동</text>
+<line x1="760.0" y1="120.0" x2="834.0" y2="120.0" stroke="#f4f7ff" stroke-width="3"/>
+<line x1="760.0" y1="112.0" x2="760.0" y2="128.0" stroke="#f4f7ff" stroke-width="3"/>
+<line x1="834.0" y1="112.0" x2="834.0" y2="128.0" stroke="#f4f7ff" stroke-width="3"/>
+<text x="797" y="104" font-size="14" fill="#f4f7ff" text-anchor="middle" font-weight="400">주먹 하나, 약 10도</text>
+<text x="450" y="682" font-size="15" fill="#e3edda" text-anchor="middle" font-weight="400">서울 기준으로 계산한 위치. 별의 점 크기는 밝기를 나타낸다.</text>
+</svg>

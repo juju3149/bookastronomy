@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">천구와 방향</title><desc id="d">관측자를 둘러싼 둥근 천장, 지평선, 천정, 북극성의 고도</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">하늘을 둥근 천장으로 생각하기: 천구</text>
+<path d="M120 440A330 330 0 0 1 780 440Z" fill="#e9f0fb" stroke="#4a6fa5" stroke-width="3"/>
+<ellipse cx="450" cy="440" rx="330" ry="46" fill="#dcebdc" stroke="#5a8f5a" stroke-width="2.5"/>
+<line x1="450.0" y1="440.0" x2="450.0" y2="118.0" stroke="#8a98a8" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="450.0" cy="110.0" r="6.0" fill="#33475b" stroke="none" stroke-width="0" />
+<text x="464" y="102" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">천정(머리 바로 위)</text>
+<line x1="450.0" y1="440.0" x2="188.5" y2="238.7" stroke="#c0492f" stroke-width="3"/>
+<circle cx="188.5" cy="238.7" r="8.0" fill="#f2b632" stroke="#b07d00" stroke-width="2" />
+<text x="175" y="209" font-size="17" fill="#22313f" text-anchor="end" font-weight="700">천구의 북극</text>
+<text x="175" y="230" font-size="15" fill="#22313f" text-anchor="end" font-weight="400">(북극성 근처)</text>
+<path d="M330 440A120 120 0 0 1 354.9 366.8" fill="none" stroke="#c0492f" stroke-width="3"/>
+<text x="265" y="426" font-size="16" fill="#c0492f" text-anchor="middle" font-weight="700">고도 약 38도</text>
+<path d="M281 211Q319 257 251 311" fill="none" stroke="#6b55b0" stroke-width="3"/>
+<polygon points="272.9,199.6 285.6,208.1 278.5,213.9" fill="#6b55b0"/>
+<text x="468" y="217" font-size="16" fill="#53409a" text-anchor="start" font-weight="400">하늘은 이 축을 중심으로</text>
+<text x="468" y="241" font-size="16" fill="#53409a" text-anchor="start" font-weight="400">하루에 한 바퀴</text>
+<text x="468" y="265" font-size="16" fill="#53409a" text-anchor="start" font-weight="400">도는 것처럼 보인다</text>
+<circle cx="450.0" cy="420.0" r="8.0" fill="#33475b" stroke="none" stroke-width="0" />
+<line x1="450.0" y1="428.0" x2="450.0" y2="450.0" stroke="#33475b" stroke-width="5"/>
+<text x="466" y="448" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">나(서울)</text>
+<text x="138" y="446" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">북</text>
+<text x="762" y="446" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">남</text>
+<text x="630" y="470" font-size="16" fill="#3d6b3d" text-anchor="middle" font-weight="700">지평선</text>
+<text x="450" y="522" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 별들이 실제로 천장에 붙어 있는 것은 아니며, 저마다 거리가 다르다.</text>
+</svg>

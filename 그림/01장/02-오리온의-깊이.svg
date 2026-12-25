@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">오리온자리의 앞모습과 옆모습</title><desc id="d">왼쪽은 지구에서 본 오리온자리, 오른쪽은 별까지의 거리를 가로로 펼친 그림</desc>
+<rect width="900" height="600" rx="14" fill="#0f1b33"/>
+<text x="450" y="38" font-size="24" fill="#f4f7ff" text-anchor="middle" font-weight="700">오리온자리를 옆에서 본다면</text>
+<line x1="129.2" y1="186.1" x2="213.6" y2="143.1" stroke="#4f6fa8" stroke-width="2"/>
+<line x1="213.6" y1="143.1" x2="255.9" y2="204.1" stroke="#4f6fa8" stroke-width="2"/>
+<line x1="129.2" y1="186.1" x2="189.8" y2="345.0" stroke="#4f6fa8" stroke-width="2"/>
+<line x1="255.9" y1="204.1" x2="227.0" y2="317.1" stroke="#4f6fa8" stroke-width="2"/>
+<line x1="227.0" y1="317.1" x2="209.1" y2="332.4" stroke="#4f6fa8" stroke-width="2"/>
+<line x1="209.1" y1="332.4" x2="189.8" y2="345.0" stroke="#4f6fa8" stroke-width="2"/>
+<line x1="189.8" y1="345.0" x2="160.7" y2="476.4" stroke="#4f6fa8" stroke-width="2"/>
+<line x1="227.0" y1="317.1" x2="300.3" y2="451.4" stroke="#4f6fa8" stroke-width="2"/>
+<line x1="160.7" y1="476.4" x2="300.3" y2="451.4" stroke="#4f6fa8" stroke-width="2"/>
+<line x1="129.2" y1="186.1" x2="255.9" y2="204.1" stroke="#4f6fa8" stroke-width="2"/>
+<circle cx="129.2" cy="186.1" r="6.0" fill="#ffb08a" stroke="none" stroke-width="0" />
+<circle cx="255.9" cy="204.1" r="4.6" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="213.6" cy="143.1" r="2.3" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="227.0" cy="317.1" r="3.8" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="209.1" cy="332.4" r="4.5" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="189.8" cy="345.0" r="4.3" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="160.7" cy="476.4" r="4.0" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="300.3" cy="451.4" r="6.5" fill="#cfe0ff" stroke="none" stroke-width="0" />
+<circle cx="213.0" cy="403.6" r="6.0" fill="#d59be0" stroke="none" stroke-width="0" />
+<text x="119" y="172" font-size="15" fill="#f4f7ff" text-anchor="end" font-weight="400">베텔게우스</text>
+<text x="268" y="194" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">벨라트릭스</text>
+<text x="314" y="471" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">리겔</text>
+<text x="149" y="496" font-size="15" fill="#f4f7ff" text-anchor="end" font-weight="400">사이프</text>
+<text x="243" y="315" font-size="15" fill="#ffd873" text-anchor="start" font-weight="700">허리띠</text>
+<text x="298" y="408" font-size="15" fill="#e6bdf0" text-anchor="start" font-weight="400">오리온 대성운</text>
+<text x="210" y="82" font-size="18" fill="#ffd873" text-anchor="middle" font-weight="700">지구에서 본 모습</text>
+<line x1="415.0" y1="66.0" x2="415.0" y2="540.0" stroke="#33456b" stroke-width="1.5"/>
+<text x="660" y="82" font-size="18" fill="#ffd873" text-anchor="middle" font-weight="700">옆에서 본 모습(거리)</text>
+<circle cx="490.0" cy="312.0" r="6.0" fill="#7fd0ff" stroke="none" stroke-width="0" />
+<text x="490" y="338" font-size="15" fill="#f4f7ff" text-anchor="middle" font-weight="400">지구</text>
+<line x1="497.0" y1="312.0" x2="632.5" y2="186.1" stroke="#2f4470" stroke-width="1.2" stroke-dasharray="4 5"/>
+<circle cx="638.5" cy="186.1" r="6.0" fill="#ffb08a" stroke="none" stroke-width="0" />
+<line x1="497.0" y1="312.0" x2="727.0" y2="317.1" stroke="#2f4470" stroke-width="1.2" stroke-dasharray="4 5"/>
+<circle cx="733.0" cy="317.1" r="3.8" fill="#e8efff" stroke="none" stroke-width="0" />
+<line x1="497.0" y1="312.0" x2="835.0" y2="332.4" stroke="#2f4470" stroke-width="1.2" stroke-dasharray="4 5"/>
+<circle cx="841.0" cy="332.4" r="4.5" fill="#e8efff" stroke="none" stroke-width="0" />
+<line x1="497.0" y1="312.0" x2="700.0" y2="345.0" stroke="#2f4470" stroke-width="1.2" stroke-dasharray="4 5"/>
+<circle cx="706.0" cy="345.0" r="4.3" fill="#e8efff" stroke="none" stroke-width="0" />
+<line x1="497.0" y1="312.0" x2="835.0" y2="403.6" stroke="#2f4470" stroke-width="1.2" stroke-dasharray="4 5"/>
+<circle cx="841.0" cy="403.6" r="6.0" fill="#d59be0" stroke="none" stroke-width="0" />
+<line x1="497.0" y1="312.0" x2="716.2" y2="451.4" stroke="#2f4470" stroke-width="1.2" stroke-dasharray="4 5"/>
+<circle cx="722.2" cy="451.4" r="6.5" fill="#cfe0ff" stroke="none" stroke-width="0" />
+<text x="638" y="152" font-size="15" fill="#f4f7ff" text-anchor="middle" font-weight="400">베텔게우스</text>
+<text x="638" y="171" font-size="15" fill="#9fb4d8" text-anchor="middle" font-weight="400">약 550광년</text>
+<text x="722" y="479" font-size="15" fill="#f4f7ff" text-anchor="middle" font-weight="400">리겔</text>
+<text x="722" y="499" font-size="15" fill="#9fb4d8" text-anchor="middle" font-weight="400">약 860광년</text>
+<text x="733" y="283" font-size="15" fill="#ffd873" text-anchor="middle" font-weight="700">허리띠 세 별</text>
+<text x="733" y="302" font-size="15" fill="#9fb4d8" text-anchor="middle" font-weight="400">약 800, 900, 1,300광년</text>
+<text x="851" y="430" font-size="15" fill="#f4f7ff" text-anchor="end" font-weight="400">대성운</text>
+<text x="851" y="450" font-size="15" fill="#9fb4d8" text-anchor="end" font-weight="400">약 1,300광년</text>
+<line x1="490.0" y1="523.0" x2="881.5" y2="523.0" stroke="#9fb4d8" stroke-width="1.5"/>
+<line x1="490.0" y1="518.0" x2="490.0" y2="528.0" stroke="#9fb4d8" stroke-width="1.5"/>
+<text x="490" y="545" font-size="14" fill="#9fb4d8" text-anchor="middle" font-weight="400">0광년</text>
+<line x1="625.0" y1="518.0" x2="625.0" y2="528.0" stroke="#9fb4d8" stroke-width="1.5"/>
+<text x="625" y="545" font-size="14" fill="#9fb4d8" text-anchor="middle" font-weight="400">500광년</text>
+<line x1="760.0" y1="518.0" x2="760.0" y2="528.0" stroke="#9fb4d8" stroke-width="1.5"/>
+<text x="760" y="545" font-size="14" fill="#9fb4d8" text-anchor="middle" font-weight="400">1,000광년</text>
+<text x="450" y="582" font-size="14" fill="#9fb4d8" text-anchor="middle" font-weight="400">왼쪽은 실제 좌표로 그렸다. 거리는 NASA 자료의 어림값이고, 자료마다 수백 광년씩 다르기도 하다.</text>
+</svg>

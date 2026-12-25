@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">북극성 찾기</title><desc id="d">12월 25일 밤 9시 서울의 북쪽 하늘. 북두칠성과 카시오페이아에서 북극성을 찾는다</desc>
+<rect width="900" height="660" rx="14" fill="#0f1b33"/>
+<text x="450" y="38" font-size="24" fill="#f4f7ff" text-anchor="middle" font-weight="700">12월 25일 밤 9시, 서울의 북쪽 하늘</text>
+<circle cx="450" cy="358" r="274.8" fill="#16274a" stroke="#6f8fcc" stroke-width="2" stroke-dasharray="7 6"/>
+<path d="M-51.1 534.4L-23.2 545.4L4.1 555.5L31.1 564.8L57.7 573.4L83.9 581.2L109.8 588.4L135.4 594.9L160.7 600.8L185.7 606.2L210.5 611.0L235.0 615.2L259.4 619.0L283.6 622.3L307.7 625.1L331.6 627.5L355.4 629.4L379.1 630.9L402.8 631.9L426.4 632.6L450.0 632.8L473.6 632.6L497.2 631.9L520.9 630.9L544.6 629.4L568.4 627.5L592.3 625.1L616.4 622.3L640.6 619.0L665.0 615.2L689.5 611.0L714.3 606.2L739.3 600.8L764.6 594.9L790.2 588.4L816.1 581.2L842.3 573.4L868.9 564.8L895.9 555.5L923.2 545.4L951.1 534.4L900 660L0 660Z" fill="#26361f" stroke="#7fa36a" stroke-width="2"/>
+<line x1="521.9" y1="649.9" x2="536.6" y2="599.3" stroke="#86a7e8" stroke-width="2.5"/>
+<line x1="536.6" y1="599.3" x2="563.5" y2="579.0" stroke="#86a7e8" stroke-width="2.5"/>
+<line x1="563.5" y1="579.0" x2="593.9" y2="550.3" stroke="#86a7e8" stroke-width="2.5"/>
+<line x1="593.9" y1="550.3" x2="628.7" y2="555.2" stroke="#86a7e8" stroke-width="2.5"/>
+<line x1="628.7" y1="555.2" x2="651.1" y2="498.2" stroke="#86a7e8" stroke-width="2.5"/>
+<line x1="651.1" y1="498.2" x2="616.7" y2="476.3" stroke="#86a7e8" stroke-width="2.5"/>
+<line x1="616.7" y1="476.3" x2="593.9" y2="550.3" stroke="#86a7e8" stroke-width="2.5"/>
+<line x1="312.4" y1="184.1" x2="327.4" y2="149.7" stroke="#86a7e8" stroke-width="2.5"/>
+<line x1="327.4" y1="149.7" x2="356.6" y2="170.0" stroke="#86a7e8" stroke-width="2.5"/>
+<line x1="356.6" y1="170.0" x2="380.1" y2="156.1" stroke="#86a7e8" stroke-width="2.5"/>
+<line x1="380.1" y1="156.1" x2="411.2" y2="174.1" stroke="#86a7e8" stroke-width="2.5"/>
+<circle cx="380.1" cy="156.1" r="4.0" fill="#f4f7ff" stroke="none" stroke-width="0" />
+<circle cx="536.6" cy="599.3" r="4.6" fill="#f4f7ff" stroke="none" stroke-width="0" />
+<circle cx="563.5" cy="579.0" r="5.1" fill="#f4f7ff" stroke="none" stroke-width="0" />
+<circle cx="628.7" cy="555.2" r="4.4" fill="#f4f7ff" stroke="none" stroke-width="0" />
+<circle cx="327.4" cy="149.7" r="4.6" fill="#f4f7ff" stroke="none" stroke-width="0" />
+<circle cx="411.2" cy="174.1" r="3.1" fill="#f4f7ff" stroke="none" stroke-width="0" />
+<circle cx="312.4" cy="184.1" r="4.5" fill="#f4f7ff" stroke="none" stroke-width="0" />
+<circle cx="356.6" cy="170.0" r="4.3" fill="#f4f7ff" stroke="none" stroke-width="0" />
+<circle cx="593.9" cy="550.3" r="3.3" fill="#f4f7ff" stroke="none" stroke-width="0" />
+<circle cx="616.7" cy="476.3" r="5.1" fill="#f4f7ff" stroke="none" stroke-width="0" />
+<circle cx="521.9" cy="649.9" r="5.0" fill="#f4f7ff" stroke="none" stroke-width="0" />
+<circle cx="651.1" cy="498.2" r="4.4" fill="#f4f7ff" stroke="none" stroke-width="0" />
+<line x1="610.7" y1="468.3" x2="469.3" y2="374.5" stroke="#ffd873" stroke-width="2.5" stroke-dasharray="8 6"/>
+<polygon points="463.4,370.6 478.1,374.9 473.0,382.5" fill="#ffd873"/>
+<circle cx="450.4" cy="353.6" r="7.0" fill="#ffd873" stroke="none" stroke-width="0" />
+<text x="434" y="360" font-size="18" fill="#ffd873" text-anchor="end" font-weight="700">북극성</text>
+<text x="631" y="472" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">두베</text>
+<text x="695" y="502" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">메라크</text>
+<text x="559" y="402" font-size="18" fill="#ffd873" text-anchor="middle" font-weight="700">5배</text>
+<text x="707" y="526" font-size="17" fill="#f4f7ff" text-anchor="start" font-weight="700">북두칠성</text>
+<text x="707" y="547" font-size="14" fill="#9fb4d8" text-anchor="start" font-weight="400">(손잡이 끝은 지평선 아래)</text>
+<text x="361" y="134" font-size="17" fill="#f4f7ff" text-anchor="middle" font-weight="700">카시오페이아</text>
+<path d="M314.1 294.6A150 150 0 0 0 310.9 414.2" fill="none" stroke="#c9b4ff" stroke-width="3"/>
+<polygon points="316.6,427.2 306.5,415.8 314.9,412.1" fill="#c9b4ff"/>
+<text x="282" y="354" font-size="15" fill="#d9caff" text-anchor="end" font-weight="400">1시간에</text>
+<text x="282" y="375" font-size="15" fill="#d9caff" text-anchor="end" font-weight="400">15도씩 돈다</text>
+<text x="150" y="520" font-size="15" fill="#9fb4d8" text-anchor="middle" font-weight="400">점선 원 안의 별은</text>
+<text x="150" y="541" font-size="15" fill="#9fb4d8" text-anchor="middle" font-weight="400">지지 않는다</text>
+<text x="450" y="650" font-size="16" fill="#c8dcb8" text-anchor="middle" font-weight="700">북쪽 지평선</text>
+</svg>
