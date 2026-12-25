@@ -85,7 +85,7 @@
 
 *그림 3. 왼쪽은 지구에서 본 오리온자리, 오른쪽은 거리를 가로로 펼친 모습. 거리는 [4]번 자료의 어림값이고, 이 강의를 위해 직접 그렸습니다.*
 
-오리온자리의 붉은 별 베텔게우스는 약 550광년, 푸른 별 리겔은 약 860광년 떨어져 있습니다. 나란히 놓인 허리띠 세 별도 약 800, 1,300, 900광년으로 제각각입니다. [[4]](https://science.nasa.gov/universe/stories/quick-reads/discovering-the-universe-through-the-constellation-orion/) 우리가 우주의 다른 곳에 산다면 오리온은 보이지 않습니다.
+오리온자리의 붉은 별 베텔게우스는 약 550광년, 푸른 별 리겔은 약 860광년 떨어져 있습니다. 나란히 놓인 허리띠 세 별도 약 800, 1,300, 900광년으로 제각각입니다. [[4]](https://science.nasa.gov/universe/stories/quick-reads/discovering-the-universe-through-the-constellation-orion/) 우리가 우주의 다른 곳에 산다면 이 별들은 전혀 다른 모양으로 보입니다.
 
 **광년**은 빛이 1년 동안 가는 거리입니다. 오늘 밤 보는 리겔의 빛은 약 860년 전, 그러니까 고려 시대에 떠난 빛입니다. 한 별자리를 보면서 우리는 서로 다른 시대를 한꺼번에 보고 있습니다.
 
