@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">수소 넷이 헬륨 하나로</title><desc id="d">수소 원자핵 네 개가 헬륨 하나가 되면서 0.7퍼센트의 무게가 빛이 되는 그림</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">수소 넷이 헬륨 하나로: 사라진 0.7%</text>
+<circle cx="110.0" cy="170.0" r="20.0" fill="#d9534f" stroke="#22313f" stroke-width="1.5" />
+<text x="110" y="176" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">+</text>
+<circle cx="172.0" cy="170.0" r="20.0" fill="#d9534f" stroke="#22313f" stroke-width="1.5" />
+<text x="172" y="176" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">+</text>
+<circle cx="110.0" cy="232.0" r="20.0" fill="#d9534f" stroke="#22313f" stroke-width="1.5" />
+<text x="110" y="238" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">+</text>
+<circle cx="172.0" cy="232.0" r="20.0" fill="#d9534f" stroke="#22313f" stroke-width="1.5" />
+<text x="172" y="238" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">+</text>
+<text x="141" y="285" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">수소 원자핵 4개</text>
+<text x="141" y="310" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">무게 4.0313</text>
+<line x1="250.0" y1="200.0" x2="378.0" y2="200.0" stroke="#33475b" stroke-width="4"/>
+<polygon points="385.0,200.0 370.5,204.6 370.5,195.4" fill="#33475b"/>
+<text x="318" y="178" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">여러 단계를</text>
+<text x="318" y="236" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">거쳐 합친다</text>
+<circle cx="455.0" cy="180.0" r="20.0" fill="#d9534f" stroke="#22313f" stroke-width="1.5" />
+<text x="455" y="186" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">+</text>
+<circle cx="492.0" cy="214.0" r="20.0" fill="#d9534f" stroke="#22313f" stroke-width="1.5" />
+<text x="492" y="220" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">+</text>
+<circle cx="492.0" cy="178.0" r="20.0" fill="#7d8a99" stroke="#22313f" stroke-width="1.5" />
+<text x="492" y="184" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700"></text>
+<circle cx="455.0" cy="216.0" r="20.0" fill="#7d8a99" stroke="#22313f" stroke-width="1.5" />
+<text x="455" y="222" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700"></text>
+<text x="474" y="285" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">헬륨 원자핵 1개</text>
+<text x="474" y="310" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">무게 4.0027</text>
+<line x1="545.0" y1="175.5" x2="633.8" y2="129.2" stroke="#d98324" stroke-width="3"/>
+<polygon points="640.0,126.0 629.2,136.8 625.0,128.6" fill="#d98324"/>
+<text x="652" y="128" font-size="17" fill="#d98324" text-anchor="start" font-weight="700">빛(감마선)</text>
+<text x="652" y="150" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">태양을 빛나게 한다</text>
+<line x1="545.0" y1="200.0" x2="633.0" y2="196.3" stroke="#2a7a52" stroke-width="3"/>
+<polygon points="640.0,196.0 625.7,201.2 625.3,192.0" fill="#2a7a52"/>
+<text x="652" y="198" font-size="17" fill="#2a7a52" text-anchor="start" font-weight="700">중성미자 2개</text>
+<text x="652" y="220" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">곧장 빠져나간다</text>
+<line x1="545.0" y1="224.5" x2="633.6" y2="263.2" stroke="#5b7fc7" stroke-width="3"/>
+<polygon points="640.0,266.0 624.8,264.4 628.5,256.0" fill="#5b7fc7"/>
+<text x="652" y="268" font-size="17" fill="#5b7fc7" text-anchor="start" font-weight="700">양전자 2개</text>
+<text x="652" y="290" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">전자와 만나 빛이 된다</text>
+<rect x="90" y="345" width="720" height="84" rx="10" fill="#fff4e3"/>
+<text x="450" y="377" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">4.0313 − 4.0027 = 0.0286, 처음 무게의 약 0.7%가 에너지로 바뀐다.</text>
+<text x="450" y="407" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">태양은 1초에 수소 약 6억 톤을 헬륨으로 바꾸고, 약 430만 톤이 빛이 되어 사라진다.</text>
+<text x="450" y="468" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 무게는 원자의 무게 단위로 적은 교과서 값이고, 붉은 공은 양성자, 회색 공은 중성자다.</text>
+</svg>

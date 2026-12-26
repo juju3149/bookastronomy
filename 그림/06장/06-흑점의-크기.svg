@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">흑점의 크기</title><desc id="d">태양 원반 위에 지구와 여러 크기의 흑점을 같은 비율로 그린 그림</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">검은 점 하나에 지구가 몇 개나 들어갈까</text>
+<circle cx="280.0" cy="300.0" r="215.0" fill="#ffe08a" stroke="#d98324" stroke-width="2.5" />
+<ellipse cx="170" cy="230" rx="6.7" ry="5.6" fill="#b5722c"/><ellipse cx="170" cy="230" rx="3.0" ry="2.6" fill="#3a1f10"/>
+<ellipse cx="350" cy="210" rx="21.7" ry="18.0" fill="#b5722c"/><ellipse cx="350" cy="210" rx="9.8" ry="8.3" fill="#3a1f10"/>
+<ellipse cx="214" cy="384" rx="18.9" ry="15.8" fill="#b5722c"/><ellipse cx="214" cy="384" rx="8.6" ry="7.3" fill="#3a1f10"/>
+<ellipse cx="236" cy="374" rx="11.0" ry="9.2" fill="#b5722c"/><ellipse cx="236" cy="374" rx="5.0" ry="4.2" fill="#3a1f10"/>
+<ellipse cx="258" cy="386" rx="14.2" ry="11.8" fill="#b5722c"/><ellipse cx="258" cy="386" rx="6.4" ry="5.5" fill="#3a1f10"/>
+<ellipse cx="280" cy="376" rx="9.5" ry="7.9" fill="#b5722c"/><ellipse cx="280" cy="376" rx="4.3" ry="3.6" fill="#3a1f10"/>
+<ellipse cx="302" cy="383" rx="17.3" ry="14.4" fill="#b5722c"/><ellipse cx="302" cy="383" rx="7.9" ry="6.7" fill="#3a1f10"/>
+<ellipse cx="260" cy="382" rx="55" ry="28" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="560.0" cy="120.0" r="2.0" fill="#2f6fd8" stroke="none" stroke-width="0" />
+<text x="574" y="125" font-size="16" fill="#1f5f9f" text-anchor="start" font-weight="700">지구(같은 비율)</text>
+<text x="545" y="200" font-size="20" fill="#c0392b" text-anchor="start" font-weight="700">A</text>
+<text x="575" y="200" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">지구의 3.4배</text>
+<text x="575" y="224" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">맨눈이 겨우 알아볼 크기(계산)</text>
+<text x="545" y="285" font-size="20" fill="#c0392b" text-anchor="start" font-weight="700">B</text>
+<text x="575" y="285" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">지구의 11배</text>
+<text x="575" y="309" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">교과서에 실린 큰 흑점</text>
+<text x="545" y="370" font-size="20" fill="#c0392b" text-anchor="start" font-weight="700">C</text>
+<text x="575" y="370" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">지구의 28배 폭</text>
+<text x="575" y="394" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">1769년 기록에 "달걀만 하다"고</text>
+<text x="575" y="418" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">적은 흑점 무리</text>
+<text x="170" y="212" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">A</text>
+<text x="384" y="200" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">B</text>
+<text x="260" y="434" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">C</text>
+<text x="450" y="545" font-size="14" fill="#a5281b" text-anchor="middle" font-weight="700">태양을 절대로 맨눈으로 확인하지 말 것. 크기의 비율은 실제이고, 흑점의 자리와 모양은 지어 그렸다.</text>
+</svg>

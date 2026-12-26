@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">태양에서 지구까지</title><desc id="d">폭발 뒤에 빛, 입자, 가스 덩어리가 차례로 지구에 닿는 때</desc>
+<rect width="900" height="520" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">태양이 폭발하면 세 번에 걸쳐 온다</text>
+<circle cx="80.0" cy="250.0" r="150.0" fill="#ffd873" stroke="#d98324" stroke-width="2" />
+<path d="M205 170q40 -40 62 -14q14 26 -34 44" fill="none" stroke="#c0392b" stroke-width="6"/>
+<text x="110" y="258" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">태양</text>
+<circle cx="820.0" cy="250.0" r="24.0" fill="#3f7fbf" stroke="#1f3f6f" stroke-width="2" />
+<text x="820" y="300" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">지구</text>
+<line x1="290.0" y1="142.0" x2="768.0" y2="179.5" stroke="#d98324" stroke-width="3.5"/>
+<polygon points="775.0,180.0 760.1,183.4 760.9,174.3" fill="#d98324"/>
+<text x="330" y="120" font-size="18" fill="#d98324" text-anchor="start" font-weight="700">1. 빛과 X선</text>
+<text x="545" y="120" font-size="18" fill="#d98324" text-anchor="start" font-weight="700">약 8분</text>
+<text x="330" y="184" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">단파 통신이 끊긴다</text>
+<line x1="290.0" y1="247.0" x2="768.0" y2="247.0" stroke="#7a4fb0" stroke-width="3.5"/>
+<polygon points="775.0,247.0 760.5,251.6 760.5,242.4" fill="#7a4fb0"/>
+<text x="330" y="225" font-size="18" fill="#7a4fb0" text-anchor="start" font-weight="700">2. 빠른 입자(양성자)</text>
+<text x="545" y="225" font-size="18" fill="#7a4fb0" text-anchor="start" font-weight="700">빠르면 몇십 분</text>
+<text x="330" y="277" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">위성과 우주비행사, 북극 항로</text>
+<line x1="290.0" y1="372.0" x2="768.1" y2="310.9" stroke="#b8562a" stroke-width="3.5"/>
+<polygon points="775.0,310.0 761.2,316.4 760.0,307.3" fill="#b8562a"/>
+<text x="330" y="312" font-size="18" fill="#b8562a" text-anchor="start" font-weight="700">3. 가스 덩어리</text>
+<text x="500" y="312" font-size="18" fill="#b8562a" text-anchor="start" font-weight="700">하루에서 나흘</text>
+<text x="330" y="390" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">오로라, 전력망, GPS</text>
+<text x="450" y="440" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">전력망에 가장 위험한 것이 가장 늦게 온다. 그래서 대비할 시간이 있다.</text>
+<text x="450" y="470" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">다만 얼마나 셀지는 지구 앞의 위성이 한 시간쯤 전에야 알려 준다.</text>
+<text x="450" y="502" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 태양과 지구의 크기와 거리는 실제 비율이 아니다.</text>
+</svg>

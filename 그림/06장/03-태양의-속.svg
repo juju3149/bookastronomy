@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">태양의 속</title><desc id="d">중심핵, 복사층, 대류층의 단면과 빛과 중성미자의 길</desc>
+<rect width="900" height="640" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">태양을 반으로 가르면</text>
+<circle cx="330.0" cy="345.0" r="266.0" fill="#fdebc8" stroke="none" stroke-width="0" />
+<circle cx="330.0" cy="345.0" r="250.0" fill="#f4a259" stroke="#c0702a" stroke-width="2" />
+<circle cx="330.0" cy="345.0" r="175.0" fill="#f7c873" stroke="none" stroke-width="0" />
+<circle cx="330.0" cy="345.0" r="62.5" fill="#fff3c4" stroke="#e0a02a" stroke-width="1.5" />
+<ellipse cx="539" cy="381" rx="30" ry="17" transform="rotate(10 539 381)" fill="none" stroke="#b8562a" stroke-width="2"/>
+<ellipse cx="515" cy="450" rx="30" ry="17" transform="rotate(30 515 450)" fill="none" stroke="#b8562a" stroke-width="2"/>
+<ellipse cx="467" cy="507" rx="30" ry="17" transform="rotate(50 467 507)" fill="none" stroke="#b8562a" stroke-width="2"/>
+<ellipse cx="404" cy="544" rx="30" ry="17" transform="rotate(70 404 544)" fill="none" stroke="#b8562a" stroke-width="2"/>
+<ellipse cx="258" cy="545" rx="30" ry="17" transform="rotate(110 258 545)" fill="none" stroke="#b8562a" stroke-width="2"/>
+<ellipse cx="194" cy="508" rx="30" ry="17" transform="rotate(130 194 508)" fill="none" stroke="#b8562a" stroke-width="2"/>
+<ellipse cx="146" cy="452" rx="30" ry="17" transform="rotate(150 146 452)" fill="none" stroke="#b8562a" stroke-width="2"/>
+<ellipse cx="121" cy="383" rx="30" ry="17" transform="rotate(170 121 383)" fill="none" stroke="#b8562a" stroke-width="2"/>
+<ellipse cx="121" cy="309" rx="30" ry="17" transform="rotate(190 121 309)" fill="none" stroke="#b8562a" stroke-width="2"/>
+<ellipse cx="145" cy="240" rx="30" ry="17" transform="rotate(210 145 240)" fill="none" stroke="#b8562a" stroke-width="2"/>
+<ellipse cx="193" cy="183" rx="30" ry="17" transform="rotate(230 193 183)" fill="none" stroke="#b8562a" stroke-width="2"/>
+<ellipse cx="256" cy="146" rx="30" ry="17" transform="rotate(250 256 146)" fill="none" stroke="#b8562a" stroke-width="2"/>
+<ellipse cx="329" cy="133" rx="30" ry="17" transform="rotate(270 329 133)" fill="none" stroke="#b8562a" stroke-width="2"/>
+<ellipse cx="402" cy="145" rx="30" ry="17" transform="rotate(290 402 145)" fill="none" stroke="#b8562a" stroke-width="2"/>
+<ellipse cx="466" cy="182" rx="30" ry="17" transform="rotate(310 466 182)" fill="none" stroke="#b8562a" stroke-width="2"/>
+<path d="M330.0 345.0L330.4 360.4L342.8 369.1L328.2 377.9L336.6 390.4L351.0 395.8L336.1 404.1L349.7 394.2L353.9 376.5L354.4 358.1L356.3 373.3L338.6 367.8L334.7 383.1L341.5 396.6L353.7 405.5L356.4 420.6L370.5 411.6L377.5 395.1L382.3 377.6L386.5 359.9L391.3 374.3L383.9 388.6L370.9 374.9L367.9 356.5L377.2 341.5L388.4 328.3L401.8 335.6L387.4 323.6L378.2 307.0L360.1 304.9L366.4 318.6L348.5 319.9L361.8 327.4L376.3 319.1L386.5 304.8L369.1 298.3L362.7 312.9L375.9 302.1L359.5 293.1L370.9 280.1L379.6 264.7L361.5 262.3L345.8 269.5L330.9 258.1L314.3 263.7L322.2 276.6L315.3 291.0L320.7 273.8L336.0 276.8L351.1 280.2L338.1 266.5L333.8 281.7L316.0 276.4L298.2 278.0L287.7 290.6L303.6 288.8L308.2 303.3L292.6 310.6L296.4 325.3L283.9 311.2L280.0 326.4L268.3 338.3L266.9 319.7L258.5 333.5L241.5 325.9L254.4 314.7L267.0 323.3L281.6 328.2L282.7 343.5L283.2 325.0L269.4 312.2L269.6 327.6L260.2 340.9L266.6 354.7L249.0 357.5L264.3 360.4L257.6 342.8L270.0 330.9L285.2 324.6L282.5 306.2L297.8 300.4L313.6 300.8L308.3 315.8L323.8 310.6L325.4 292.3L309.9 299.8L324.7 292.4L311.3 279.2L317.2 262.1L311.5 277.0L316.5 291.3L299.4 295.6L309.4 306.9L295.8 316.9L311.2 311.3L301.7 324.6L317.6 324.1L332.8 327.3L339.9 340.6L342.4 322.5L330.2 333.8L324.8 348.8L337.6 357.0L353.4 353.5L337.2 359.8L340.5 374.6L355.2 379.3L370.1 383.5L377.3 396.8L368.6 380.1L377.5 392.2L392.9 395.0L374.8 394.5L373.8 410.0L389.6 408.2L400.7 418.4L382.9 413.8L384.3 395.5L368.9 403.1L384.7 400.2L366.8 401.1L366.5 416.5L351.0 424.0L366.4 426.4L350.4 432.9L349.4 448.4L361.3 436.0L368.5 419.6L350.4 418.2L365.9 420.0L364.3 435.5L364.0 450.9L367.3 465.8L368.2 481.2L378.7 467.2L388.3 478.9L403.3 482.7L417.5 473.8L400.7 465.4L416.6 462.9L401.5 471.1L414.2 459.7L403.5 444.1L406.7 426.1L405.0 407.6L386.9 406.7L400.0 414.5L403.0 429.5L413.8 415.8L426.4 404.3L440.4 395.0L430.5 408.0L420.0 392.3L424.1 374.6L412.3 359.8L417.9 342.6L400.1 338.1L389.4 322.5L381.6 305.3L378.5 320.7L392.5 311.2L407.7 305.1L421.8 311.2L437.4 306.6L452.8 301.0L443.3 284.7L458.5 287.8L471.1 276.2L481.8 286.9L497.3 282.0" fill="none" stroke="#c0392b" stroke-width="2"/>
+<line x1="330.0" y1="345.0" x2="619.5" y2="249.1" stroke="#2a7a52" stroke-width="3.5"/>
+<polygon points="626.2,246.9 613.8,255.8 610.9,247.1" fill="#2a7a52"/>
+<rect x="296" y="363" width="68" height="25" rx="6" fill="#fff7dc"/>
+<text x="330" y="381" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">중심핵</text>
+<rect x="296" y="464" width="68" height="25" rx="6" fill="#fff7dc"/>
+<text x="330" y="482" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">복사층</text>
+
+<text x="330" y="566" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">대류층</text>
+<text x="640" y="290" font-size="17" fill="#a8650c" text-anchor="start" font-weight="700">중심핵</text>
+<text x="640" y="313" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">약 1,500만 도, 물의 150배 무게</text>
+<text x="640" y="333" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">여기서만 핵융합을 한다</text>
+<text x="640" y="368" font-size="17" fill="#a8650c" text-anchor="start" font-weight="700">복사층</text>
+<text x="640" y="391" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">빛이 부딪치고 또 부딪치며</text>
+<text x="640" y="411" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">아주 천천히 밖으로 나간다</text>
+<text x="640" y="446" font-size="17" fill="#a8431c" text-anchor="start" font-weight="700">대류층</text>
+<text x="640" y="469" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">끓는 국처럼 뜨거운 가스가</text>
+<text x="640" y="489" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">올라오고 식은 가스가 내려간다</text>
+<text x="640" y="524" font-size="17" fill="#a8431c" text-anchor="start" font-weight="700">겉(광구)</text>
+<text x="640" y="547" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">약 5,800도(절대온도)</text>
+<text x="640" y="567" font-size="15" fill="#22313f" text-anchor="start" font-weight="400"></text>
+<text x="630" y="150" font-size="16" fill="#2a7a52" text-anchor="start" font-weight="700">중성미자: 2초 만에 빠져나온다</text>
+<text x="630" y="178" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">빛: 10만 년 넘게 헤맨다</text>
+<text x="450" y="628" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 층의 두께는 실제 비율이고, 빛의 길과 소용돌이는 모양만 나타냈다.</text>
+</svg>

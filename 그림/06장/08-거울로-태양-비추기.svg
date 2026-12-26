@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">거울로 태양 비추기</title><desc id="d">창가의 거울에 구멍 뚫린 종이를 붙여 어두운 방 안의 벽에 태양을 비추는 방법</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">태양을 등지고 벽에서 본다</text>
+<rect x="230" y="80" width="630" height="330" fill="#3a4658"/>
+<rect x="230" y="235" width="14" height="86" fill="#bfe0f5"/>
+<text x="545" y="112" font-size="17" fill="#dbe4f0" text-anchor="middle" font-weight="700">어두운 방</text>
+<circle cx="70.0" cy="120.0" r="34.0" fill="#f2b632" stroke="#b07d00" stroke-width="2" />
+<text x="70" y="176" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">태양</text>
+<g transform="rotate(33 150 330)"><rect x="126" y="325" width="48" height="10" fill="#8a98a8" stroke="#33475b"/><rect x="126" y="321" width="19" height="5" fill="#fff" stroke="#33475b"/><rect x="155" y="321" width="19" height="5" fill="#fff" stroke="#33475b"/></g>
+<line x1="95.0" y1="150.0" x2="154.0" y2="324.0" stroke="#e0a800" stroke-width="3"/>
+<path d="M156 324L842 210L842 292Z" fill="#ffe9a8" fill-opacity=".5"/>
+<line x1="156.0" y1="324.0" x2="842.0" y2="251.0" stroke="#e0a800" stroke-width="2.5"/>
+<rect x="842" y="190" width="10" height="122" fill="#ffffff"/>
+<ellipse cx="845" cy="251" rx="6" ry="41" fill="#ffd45e" stroke="#d98324" stroke-width="1.5"/>
+<circle cx="844.0" cy="238.0" r="2.6" fill="#5a3410" stroke="none" stroke-width="0" />
+<circle cx="844.0" cy="266.0" r="2.0" fill="#5a3410" stroke="none" stroke-width="0" />
+<text x="132" y="376" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">손거울에</text>
+<text x="132" y="396" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">구멍 뚫은 종이를 붙인다</text>
+<text x="132" y="418" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="700">구멍 4mm쯤</text>
+<text x="832" y="342" font-size="15" fill="#fff" text-anchor="end" font-weight="700">흰 종이를</text>
+<text x="832" y="362" font-size="15" fill="#fff" text-anchor="end" font-weight="700">붙인 벽</text>
+<line x1="250.0" y1="392.0" x2="836.0" y2="392.0" stroke="#dbe4f0" stroke-width="1.6"/>
+<text x="545" y="384" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">멀수록 크고 흐리다: 10m면 9cm, 20m면 19cm</text>
+<text x="545" y="150" font-size="18" fill="#ffd873" text-anchor="middle" font-weight="700">사람은 벽만 본다</text>
+<text x="545" y="176" font-size="16" fill="#ffd873" text-anchor="middle" font-weight="400">거울도 태양도 보지 않는다</text>
+<text x="450" y="470" font-size="16" fill="#a5281b" text-anchor="middle" font-weight="700">반사된 빛이 사람의 얼굴이나 길, 이웃집으로 가지 않게 하고, 끝나면 거울을 엎어 둔다.</text>
+<text x="450" y="520" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 상의 크기는 거리의 107분의 1로 계산했다.</text>
+</svg>
