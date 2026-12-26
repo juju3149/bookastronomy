@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">앞지르기</title><desc id="d">지구가 안쪽에서 화성을 앞지를 때 화성이 뒤로 가 보이는 까닭</desc>
+<rect width="900" height="640" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">뒷걸음질은 앞지르기의 착시다</text>
+<text x="250" y="80" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">위에서 내려다본 길</text>
+<text x="725" y="80" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">지구에서 본 하늘의 자리</text>
+<circle cx="120.0" cy="335.0" r="14.0" fill="#f2b632" stroke="#b07d00" stroke-width="2" />
+<text x="120" y="371" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">태양</text>
+<path d="M31.3 473.3L41.2 478.9L51.5 483.9L62.1 488.2L73.0 491.7L84.2 494.4L95.5 496.4L106.9 497.6L118.3 498.0L129.8 497.5L141.3 496.3L152.6 494.3L163.8 491.5L174.7 488.0L185.4 483.6L195.8 478.6L205.8 472.8L215.3 466.3L224.4 459.2L233.0 451.4L241.0 443.1L248.4 434.3L255.1 424.9L261.2 415.1L266.6 404.9L271.3 394.4L275.2 383.6L278.3 372.5L280.7 361.2L282.3 349.8L283.0 338.4L283.0 326.9L282.2 315.4L280.6 304.1L278.2 292.9L275.0 281.9L271.1 271.2L266.5 260.7L261.1 250.7L255.1 241.0L248.4 231.8L241.2 223.1L233.3 214.9L224.9 207.2L216.1 200.2L206.7 193.8L197.0 188.1L186.9 183.0L176.5 178.7L165.9 175.0L155.0 172.2L144.0 170.0L132.8 168.6L121.6 168.0L110.4 168.2L99.2 169.1L88.2 170.7L77.2 173.1L66.5 176.3L56.0 180.1L45.8 184.7L35.9 189.9" fill="none" stroke="#5b9bd5" stroke-width="1.6" opacity=".5"/>
+<path d="M269.6 548.9L277.2 544.3L284.6 539.5L291.8 534.5L298.7 529.2L305.5 523.7L312.1 517.9L318.4 512.0L324.5 505.9L330.4 499.5L336.1 493.0L341.5 486.4L346.7 479.5L351.6 472.5L356.3 465.3L360.7 458.0L364.9 450.6L368.8 443.0L372.4 435.4L375.7 427.6L378.8 419.7L381.7 411.8L384.2 403.7L386.5 395.6L388.5 387.4L390.2 379.2L391.6 370.9L392.8 362.6L393.7 354.2L394.3 345.9L394.6 337.5L394.6 329.1L394.4 320.7L393.8 312.4L393.0 304.0L391.9 295.7L390.6 287.5L388.9 279.3L387.0 271.1L384.8 263.0L382.3 255.0L379.6 247.1L376.6 239.2L373.3 231.5L369.8 223.8L366.0 216.3L361.9 208.9L357.6 201.6L353.1 194.5L348.3 187.5L343.2 180.7L337.9 174.1L332.4 167.6L326.7 161.3L320.7 155.1L314.6 149.2L308.2 143.5L301.6 138.0L294.8 132.7L287.8 127.6L280.6 122.8L273.2 118.2" fill="none" stroke="#d9694a" stroke-width="1.6" opacity=".5"/>
+<line x1="144.1" y1="495.9" x2="425.4" y2="489.3" stroke="#4a6fa5" stroke-width="2" stroke-dasharray="6 5"/>
+<polygon points="432.4,489.2 418.0,494.1 417.8,484.9" fill="#4a6fa5"/>
+<circle cx="144.1" cy="495.9" r="9.0" fill="#3f7fbf" stroke="#1f3f6f" stroke-width="1.2" />
+<circle cx="337.5" cy="491.4" r="8.0" fill="#d9694a" stroke="#7a2f1a" stroke-width="1.2" />
+<text x="129" y="502" font-size="16" fill="#1f3f6f" text-anchor="end" font-weight="700">①</text>
+<text x="341" y="516" font-size="16" fill="#7a2f1a" text-anchor="middle" font-weight="700">①</text>
+<line x1="242.9" y1="441.0" x2="466.3" y2="403.0" stroke="#c0492f" stroke-width="2" stroke-dasharray="6 5"/>
+<polygon points="473.2,401.8 459.7,408.8 458.1,399.7" fill="#c0492f"/>
+<circle cx="242.9" cy="441.0" r="9.0" fill="#3f7fbf" stroke="#1f3f6f" stroke-width="1.2" />
+<circle cx="379.6" cy="417.7" r="8.0" fill="#d9694a" stroke="#7a2f1a" stroke-width="1.2" />
+<text x="228" y="447" font-size="16" fill="#1f3f6f" text-anchor="end" font-weight="700">②</text>
+<text x="384" y="443" font-size="16" fill="#7a2f1a" text-anchor="middle" font-weight="700">②</text>
+<line x1="283.1" y1="335.5" x2="482.6" y2="335.3" stroke="#c0492f" stroke-width="2" stroke-dasharray="6 5"/>
+<polygon points="489.6,335.3 475.1,339.9 475.1,330.7" fill="#c0492f"/>
+<circle cx="283.1" cy="335.5" r="9.0" fill="#3f7fbf" stroke="#1f3f6f" stroke-width="1.2" />
+<circle cx="394.6" cy="335.4" r="8.0" fill="#d9694a" stroke="#7a2f1a" stroke-width="1.2" />
+<text x="268" y="341" font-size="16" fill="#1f3f6f" text-anchor="end" font-weight="700">③</text>
+<text x="399" y="360" font-size="16" fill="#7a2f1a" text-anchor="middle" font-weight="700">③</text>
+<line x1="244.9" y1="227.4" x2="467.7" y2="266.1" stroke="#c0492f" stroke-width="2" stroke-dasharray="6 5"/>
+<polygon points="474.6,267.3 459.5,269.3 461.0,260.3" fill="#c0492f"/>
+<circle cx="244.9" cy="227.4" r="9.0" fill="#3f7fbf" stroke="#1f3f6f" stroke-width="1.2" />
+<circle cx="381.0" cy="251.0" r="8.0" fill="#d9694a" stroke="#7a2f1a" stroke-width="1.2" />
+<text x="230" y="233" font-size="16" fill="#1f3f6f" text-anchor="end" font-weight="700">④</text>
+<text x="385" y="237" font-size="16" fill="#7a2f1a" text-anchor="middle" font-weight="700">④</text>
+<line x1="138.4" y1="169.2" x2="423.2" y2="171.5" stroke="#4a6fa5" stroke-width="2" stroke-dasharray="6 5"/>
+<polygon points="430.2,171.5 415.6,176.0 415.7,166.8" fill="#4a6fa5"/>
+<circle cx="138.4" cy="169.2" r="9.0" fill="#3f7fbf" stroke="#1f3f6f" stroke-width="1.2" />
+<circle cx="335.2" cy="170.8" r="8.0" fill="#d9694a" stroke="#7a2f1a" stroke-width="1.2" />
+<text x="123" y="175" font-size="16" fill="#1f3f6f" text-anchor="end" font-weight="700">⑤</text>
+<text x="339" y="157" font-size="16" fill="#7a2f1a" text-anchor="middle" font-weight="700">⑤</text>
+<text x="150" y="154" font-size="15" fill="#1f5f9f" text-anchor="end" font-weight="700">지구(빠르다)</text>
+<text x="400" y="140" font-size="15" fill="#a8442b" text-anchor="middle" font-weight="700">화성(느리다)</text>
+<line x1="540.0" y1="110.0" x2="540.0" y2="560.0" stroke="#d5dce4" stroke-width="1.5"/>
+<rect x="575" y="120" width="300" height="430" rx="10" fill="#f2f5f9"/>
+<path d="M600.0 312.9L604.8 295.2L609.6 278.4L614.4 262.5L619.2 247.8L624.0 234.2L628.8 221.8L633.6 210.7L638.4 201.0L643.2 192.8L648.0 186.1L652.8 181.0L657.6 177.6L662.4 176.0L667.2 176.3" fill="none" stroke="#4a6fa5" stroke-width="4"/>
+<path d="M662.4 176.0L667.2 176.3L672.0 178.5L676.8 182.7L681.6 188.8L686.4 196.9L691.2 207.0L696.0 219.0L700.8 232.7L705.6 248.1L710.4 264.9L715.2 282.8L720.0 301.7L724.8 321.1L729.6 340.9L734.4 360.5L739.2 379.7L744.0 398.2L748.8 415.6L753.6 431.8L758.4 446.4L763.2 459.4L768.0 470.5L772.8 479.8L777.6 487.2L782.4 492.6L787.2 496.0L792.0 497.6L796.8 497.3" fill="none" stroke="#c0492f" stroke-width="4"/>
+<path d="M792.0 497.6L796.8 497.3L801.6 495.3L806.4 491.5L811.2 486.2L816.0 479.2L820.8 470.9L825.6 461.1L830.4 450.1L835.2 437.8L840.0 424.4L844.8 409.9L849.6 394.4L854.4 378.0L859.2 360.7L864.0 342.5" fill="none" stroke="#4a6fa5" stroke-width="4"/>
+<circle cx="600.0" cy="312.9" r="7.0" fill="#4a6fa5" stroke="#ffffff" stroke-width="1.5" />
+<text x="612" y="343" font-size="15" fill="#4a6fa5" text-anchor="start" font-weight="700">① 12월 1일</text>
+<circle cx="664.0" cy="175.9" r="7.0" fill="#c0492f" stroke="#ffffff" stroke-width="1.5" />
+<text x="674" y="160" font-size="15" fill="#c0492f" text-anchor="middle" font-weight="700">② 1월 10일</text>
+<circle cx="728.0" cy="334.3" r="7.0" fill="#c0492f" stroke="#ffffff" stroke-width="1.5" />
+<text x="716" y="360" font-size="15" fill="#c0492f" text-anchor="end" font-weight="700">③ 2월 19일</text>
+<circle cx="793.6" cy="497.7" r="7.0" fill="#c0492f" stroke="#ffffff" stroke-width="1.5" />
+<text x="792" y="526" font-size="15" fill="#c0492f" text-anchor="middle" font-weight="700">④ 4월 1일</text>
+<circle cx="864.0" cy="342.5" r="7.0" fill="#4a6fa5" stroke="#ffffff" stroke-width="1.5" />
+<text x="872" y="327" font-size="15" fill="#4a6fa5" text-anchor="end" font-weight="700">⑤ 5월 15일</text>
+<text x="582" y="140" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">↑ 동쪽</text>
+<text x="588" y="540" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">↓ 서쪽</text>
+<text x="862" y="146" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">시간 →</text>
+<text x="450" y="592" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">화살표가 가리키는 쪽을 보자. ②에서 ④까지 지구가 앞지르는 동안 방향이 거꾸로 돌아간다.</text>
+<text x="450" y="618" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">왼쪽과 오른쪽 모두 2026년 12월~2027년 5월의 실제 자리를 계산해 그렸다.</text>
+</svg>

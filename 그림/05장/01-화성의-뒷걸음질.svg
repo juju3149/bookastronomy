@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">화성의 뒷걸음질</title><desc id="d">2026년 12월부터 2027년 5월까지 별 사이를 지나는 화성의 길</desc>
+<rect width="900" height="620" rx="14" fill="#0f1b33"/>
+<text x="450" y="38" font-size="24" fill="#f4f7ff" text-anchor="middle" font-weight="700">화성이 뒤로 걷는 석 달: 2027년 1월 10일~4월 1일</text>
+<line x1="517.1" y1="404.8" x2="523.1" y2="289.7" stroke="#4f6fa8" stroke-width="1.6"/>
+<line x1="523.1" y1="289.7" x2="450.2" y2="215.8" stroke="#4f6fa8" stroke-width="1.6"/>
+<line x1="450.2" y1="215.8" x2="469.1" y2="130.0" stroke="#4f6fa8" stroke-width="1.6"/>
+<line x1="469.1" y1="130.0" x2="607.1" y2="67.8" stroke="#4f6fa8" stroke-width="1.6"/>
+<line x1="607.1" y1="67.8" x2="647.0" y2="121.4" stroke="#4f6fa8" stroke-width="1.6"/>
+<circle cx="517.1" cy="404.8" r="4.8" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="523.1" cy="289.7" r="2.2" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="450.2" cy="215.8" r="4.1" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="469.1" cy="130.0" r="2.3" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="607.1" cy="67.8" r="1.8" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="647.0" cy="121.4" r="2.8" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="137.9" cy="199.4" r="3.3" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="137.2" cy="321.7" r="2.5" fill="#e8efff" stroke="none" stroke-width="0" />
+<text x="517" y="433" font-size="16" fill="#f4f7ff" text-anchor="middle" font-weight="400">레굴루스</text>
+<text x="436" y="210" font-size="15" fill="#9fb4d8" text-anchor="end" font-weight="400">사자의 갈기</text>
+<path d="M427.0 389.2L419.3 391.5L411.7 393.8L404.3 396.0L397.0 398.2L389.9 400.3L383.0 402.3L376.2 404.3L369.6 406.2L363.1 408.0L356.9 409.8L350.8 411.5L344.9 413.1L339.1 414.6L333.6 416.1L328.2 417.5L323.0 418.8L318.1 420.0L313.3 421.1L308.7 422.1L304.4 423.1L300.2 424.0L296.3 424.7L292.6 425.4L289.1 426.0L285.9 426.4L282.9 426.8L280.1 427.1L277.5 427.2L275.2 427.3L273.2 427.2L271.4 427.1L269.9 426.8L268.6 426.4L267.6 426.0L266.8 425.4L266.4 424.6" fill="none" stroke="#7fb8ff" stroke-width="4"/>
+<path d="M266.4 424.6L266.2 423.8L266.3 422.9L266.6 421.8L267.3 420.6L268.2 419.4L269.4 418.0L271.0 416.4L272.8 414.8L274.9 413.1L277.3 411.2L280.0 409.2L283.0 407.1L286.3 405.0L289.9 402.7L293.8 400.3L297.9 397.8L302.4 395.2L307.2 392.5L312.2 389.7L317.5 386.9L323.1 383.9L329.0 380.9L335.1 377.8L341.5 374.6L348.1 371.4L355.0 368.2L362.1 364.8L369.4 361.5L377.0 358.1L384.7 354.6L392.6 351.2L400.7 347.7L408.9 344.2L417.3 340.8L425.8 337.3L434.4 333.8L443.1 330.4L451.9 327.0L460.8 323.6L469.7 320.3L478.6 317.0L487.6 313.8L496.5 310.6L505.5 307.6L514.4 304.5L523.2 301.6L532.0 298.8L540.6 296.0L549.2 293.3L557.6 290.8L565.9 288.3L574.1 285.9L582.1 283.7L589.9 281.6L597.5 279.5L605.0 277.6L612.2 275.8L619.1 274.2L625.9 272.6L632.4 271.2L638.6 269.9L644.6 268.7L650.3 267.6L655.8 266.6L660.9 265.8L665.8 265.1L670.4 264.5L674.7 264.0L678.7 263.6L682.4 263.4L685.8 263.2L688.9 263.2L691.7 263.3L694.3 263.4L696.5 263.7L698.4 264.1L700.0 264.6L701.4 265.2L702.4 265.9L703.2 266.6L703.6 267.5" fill="none" stroke="#ff8a65" stroke-width="5"/>
+<path d="M703.6 267.5L703.8 268.5L703.7 269.5L703.4 270.7L702.7 271.9L701.8 273.2L700.7 274.6L699.3 276.1L697.6 277.7L695.6 279.3L693.5 281.1L691.0 282.9L688.4 284.7L685.5 286.7L682.4 288.7L679.0 290.8L675.5 293.0L671.7 295.2L667.7 297.5L663.5 299.9L659.2 302.3L654.6 304.8L649.8 307.4L644.8 310.0L639.7 312.7L634.4 315.4L628.9 318.2L623.2 321.1L617.4 324.0L611.4 327.0L605.2 330.0L598.9 333.1L592.4 336.3L585.8 339.5L579.1 342.8L572.2 346.1L565.1 349.5L558.0 352.9L550.7 356.4L543.3 359.9L535.7 363.5L528.0 367.1L520.3 370.8L512.4 374.5L504.3 378.3L496.2 382.1L488.0 385.9" fill="none" stroke="#7fb8ff" stroke-width="4"/>
+<circle cx="427.0" cy="389.2" r="6.0" fill="#bcd8ff" stroke="#f4f7ff" stroke-width="1.2" />
+<text x="433" y="415" font-size="15" fill="#f4f7ff" text-anchor="middle" font-weight="400">12월 5일</text>
+<circle cx="266.4" cy="424.6" r="6.0" fill="#ff7043" stroke="#f4f7ff" stroke-width="1.2" />
+<text x="252" y="433" font-size="15" fill="#f4f7ff" text-anchor="end" font-weight="400">1월 10일 멈춤</text>
+<circle cx="392.6" cy="351.2" r="6.0" fill="#ff7043" stroke="#f4f7ff" stroke-width="1.2" />
+<text x="393" y="337" font-size="15" fill="#f4f7ff" text-anchor="middle" font-weight="400">2월 10일</text>
+<circle cx="478.6" cy="317.0" r="9.0" fill="#ff7043" stroke="#f4f7ff" stroke-width="1.2" />
+<text x="465" y="305" font-size="16" fill="#ffd873" text-anchor="end" font-weight="700">2월 20일 충(가장 밝다)</text>
+<circle cx="625.9" cy="272.6" r="6.0" fill="#ff7043" stroke="#f4f7ff" stroke-width="1.2" />
+<text x="618" y="259" font-size="15" fill="#f4f7ff" text-anchor="end" font-weight="400">3월 10일</text>
+<circle cx="703.6" cy="267.5" r="6.0" fill="#ff7043" stroke="#f4f7ff" stroke-width="1.2" />
+<text x="720" y="264" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">4월 1일 멈춤</text>
+<circle cx="605.2" cy="330.0" r="6.0" fill="#bcd8ff" stroke="#f4f7ff" stroke-width="1.2" />
+<text x="605" y="358" font-size="15" fill="#f4f7ff" text-anchor="middle" font-weight="400">5월 1일</text>
+<circle cx="488.0" cy="385.9" r="6.0" fill="#bcd8ff" stroke="#f4f7ff" stroke-width="1.2" />
+<text x="488" y="372" font-size="15" fill="#f4f7ff" text-anchor="middle" font-weight="400">5월 17일</text>
+<text x="60" y="560" font-size="16" fill="#9fb4d8" text-anchor="start" font-weight="700">← 동쪽</text>
+<text x="840" y="560" font-size="16" fill="#9fb4d8" text-anchor="end" font-weight="700">서쪽 →</text>
+<line x1="330.0" y1="556.0" x2="380.0" y2="556.0" stroke="#7fb8ff" stroke-width="4"/>
+<text x="388" y="561" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">동쪽으로 걷기</text>
+<line x1="520.0" y1="556.0" x2="570.0" y2="556.0" stroke="#ff8a65" stroke-width="5"/>
+<text x="578" y="561" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">뒷걸음질</text>
+<text x="450" y="596" font-size="14" fill="#9fb4d8" text-anchor="middle" font-weight="400">실제 좌표로 계산해 그렸다. 북쪽이 위이고, 하늘을 올려다보는 방향이라 동쪽이 왼쪽이다.</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">거리와 주기</title><desc id="d">행성과 목성 위성의 거리와 주기를 로그 눈금에 그린 그림</desc>
+<rect width="900" height="640" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">멀수록 느리다: 같은 기울기의 두 줄</text>
+<line x1="110.0" y1="540.0" x2="110.0" y2="80.0" stroke="#e1e7ee" stroke-width="1.2"/>
+<text x="110" y="562" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">10만 km</text>
+<line x1="110.0" y1="540.0" x2="850.0" y2="540.0" stroke="#e1e7ee" stroke-width="1.2"/>
+<text x="102" y="545" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">1일</text>
+<line x1="258.0" y1="540.0" x2="258.0" y2="80.0" stroke="#e1e7ee" stroke-width="1.2"/>
+<text x="258" y="562" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">100만</text>
+<line x1="110.0" y1="448.0" x2="850.0" y2="448.0" stroke="#e1e7ee" stroke-width="1.2"/>
+<text x="102" y="453" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">10일</text>
+<line x1="406.0" y1="540.0" x2="406.0" y2="80.0" stroke="#e1e7ee" stroke-width="1.2"/>
+<text x="406" y="562" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1,000만</text>
+<line x1="110.0" y1="356.0" x2="850.0" y2="356.0" stroke="#e1e7ee" stroke-width="1.2"/>
+<text x="102" y="361" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">100일</text>
+<line x1="554.0" y1="540.0" x2="554.0" y2="80.0" stroke="#e1e7ee" stroke-width="1.2"/>
+<text x="554" y="562" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1억</text>
+<line x1="110.0" y1="264.0" x2="850.0" y2="264.0" stroke="#e1e7ee" stroke-width="1.2"/>
+<text x="102" y="269" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">1,000일</text>
+<line x1="702.0" y1="540.0" x2="702.0" y2="80.0" stroke="#e1e7ee" stroke-width="1.2"/>
+<text x="702" y="562" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">10억</text>
+<line x1="110.0" y1="172.0" x2="850.0" y2="172.0" stroke="#e1e7ee" stroke-width="1.2"/>
+<text x="102" y="177" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">1만 일</text>
+<line x1="850.0" y1="540.0" x2="850.0" y2="80.0" stroke="#e1e7ee" stroke-width="1.2"/>
+<text x="850" y="562" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">100억 km</text>
+<line x1="110.0" y1="80.0" x2="850.0" y2="80.0" stroke="#e1e7ee" stroke-width="1.2"/>
+<text x="102" y="85" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">10만 일</text>
+<line x1="495.1" y1="383.3" x2="827.1" y2="73.8" stroke="#e0a02a" stroke-width="2.5"/>
+<line x1="184.8" y1="533.7" x2="328.6" y2="399.6" stroke="#8a6fd0" stroke-width="2.5"/>
+<circle cx="518.9" cy="361.1" r="6.5" fill="#c97a12" stroke="#7a4a08" stroke-width="1.2" />
+<text x="507" y="355" font-size="15" fill="#22313f" text-anchor="end" font-weight="400">수성</text>
+<circle cx="559.1" cy="323.7" r="6.5" fill="#c97a12" stroke="#7a4a08" stroke-width="1.2" />
+<text x="547" y="318" font-size="15" fill="#22313f" text-anchor="end" font-weight="400">금성</text>
+<circle cx="579.9" cy="304.2" r="6.5" fill="#c97a12" stroke="#7a4a08" stroke-width="1.2" />
+<text x="568" y="298" font-size="15" fill="#22313f" text-anchor="end" font-weight="400">지구</text>
+<circle cx="607.0" cy="279.0" r="6.5" fill="#c97a12" stroke="#7a4a08" stroke-width="1.2" />
+<text x="595" y="273" font-size="15" fill="#22313f" text-anchor="end" font-weight="400">화성</text>
+<circle cx="685.9" cy="205.4" r="6.5" fill="#c97a12" stroke="#7a4a08" stroke-width="1.2" />
+<text x="674" y="199" font-size="15" fill="#22313f" text-anchor="end" font-weight="400">목성</text>
+<circle cx="725.1" cy="169.1" r="6.5" fill="#c97a12" stroke="#7a4a08" stroke-width="1.2" />
+<text x="713" y="163" font-size="15" fill="#22313f" text-anchor="end" font-weight="400">토성</text>
+<circle cx="769.7" cy="127.3" r="6.5" fill="#c97a12" stroke="#7a4a08" stroke-width="1.2" />
+<text x="758" y="121" font-size="15" fill="#22313f" text-anchor="end" font-weight="400">천왕성</text>
+<circle cx="798.9" cy="100.5" r="6.5" fill="#c97a12" stroke="#7a4a08" stroke-width="1.2" />
+<text x="787" y="95" font-size="15" fill="#22313f" text-anchor="end" font-weight="400">해왕성</text>
+<circle cx="202.5" cy="517.2" r="6.5" fill="#6b55b0" stroke="#3a2a78" stroke-width="1.2" />
+<text x="215" y="533" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">이오</text>
+<circle cx="232.4" cy="489.4" r="6.5" fill="#6b55b0" stroke="#3a2a78" stroke-width="1.2" />
+<text x="244" y="505" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">유로파</text>
+<circle cx="262.3" cy="461.3" r="6.5" fill="#6b55b0" stroke="#3a2a78" stroke-width="1.2" />
+<text x="274" y="477" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">가니메데</text>
+<circle cx="298.7" cy="427.5" r="6.5" fill="#6b55b0" stroke="#3a2a78" stroke-width="1.2" />
+<text x="311" y="444" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">칼리스토</text>
+<text x="432" y="140" font-size="18" fill="#a8650c" text-anchor="middle" font-weight="700">태양을 도는 행성</text>
+<text x="481" y="452" font-size="18" fill="#53409a" text-anchor="middle" font-weight="700">목성을 도는 달</text>
+<text x="480" y="596" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">가로는 가운데까지의 거리, 세로는 한 바퀴 도는 시간. 눈금 한 칸이 열 배다.</text>
+<text x="480" y="620" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">두 줄의 높이 차이가 태양과 목성의 무게 차이(약 1,050배)를 알려 준다. 값은 NASA와 교과서, 줄은 계산.</text>
+</svg>
