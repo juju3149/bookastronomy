@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">수성의 하루</title><desc id="d">수성이 태양을 두 바퀴 도는 동안 세 번 자전해서 해가 한 번 뜨고 지는 그림</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">하루가 두 해나 되는 행성</text>
+<text x="245" y="78" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">첫 번째 해(0~88일)</text>
+<ellipse cx="214.2" cy="275" rx="150" ry="146.8" fill="none" stroke="#a9b6c4" stroke-width="1.8" stroke-dasharray="5 5"/>
+<circle cx="245.0" cy="275.0" r="20.0" fill="#ffd24a" stroke="#d98324" stroke-width="2" />
+<circle cx="364.2" cy="275.0" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M364.2 292.0A17 17 0 0 1 364.2 258.0Z" fill="#e9dcc3"/>
+<line x1="354.2" y1="275.0" x2="337.2" y2="275.0" stroke="#c0392b" stroke-width="4"/>
+<circle cx="335.2" cy="275.0" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="301.0" cy="155.3" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M316.4 162.5A17 17 0 0 1 285.7 148.1Z" fill="#e9dcc3"/>
+<line x1="297.2" y1="164.6" x2="290.7" y2="180.3" stroke="#c0392b" stroke-width="4"/>
+<circle cx="289.9" cy="182.1" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="184.1" cy="131.2" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M199.8 124.5A17 17 0 0 1 168.5 137.8Z" fill="#e9dcc3"/>
+<line x1="191.2" y1="138.2" x2="203.2" y2="150.3" stroke="#c0392b" stroke-width="4"/>
+<circle cx="204.7" cy="151.7" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="95.6" cy="185.1" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M104.4 170.5A17 17 0 0 1 86.8 199.6Z" fill="#e9dcc3"/>
+<line x1="104.8" y1="181.2" x2="120.6" y2="174.7" stroke="#c0392b" stroke-width="4"/>
+<circle cx="122.4" cy="174.0" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="64.2" cy="275.0" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M64.2 258.0A17 17 0 0 1 64.2 292.0Z" fill="#e9dcc3"/>
+<line x1="64.2" y1="265.0" x2="64.2" y2="248.0" stroke="#c0392b" stroke-width="4"/>
+<circle cx="64.2" cy="246.0" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="95.6" cy="364.9" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M86.8 350.4A17 17 0 0 1 104.4 379.5Z" fill="#e9dcc3"/>
+<line x1="86.4" y1="361.1" x2="70.7" y2="354.6" stroke="#c0392b" stroke-width="4"/>
+<circle cx="68.8" cy="353.8" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="184.1" cy="418.8" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M168.5 412.2A17 17 0 0 1 199.8 425.5Z" fill="#e9dcc3"/>
+<line x1="177.1" y1="425.9" x2="165.1" y2="437.9" stroke="#c0392b" stroke-width="4"/>
+<circle cx="163.6" cy="439.3" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="301.0" cy="394.7" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M285.7 401.9A17 17 0 0 1 316.4 387.5Z" fill="#e9dcc3"/>
+<line x1="304.9" y1="403.9" x2="311.4" y2="419.6" stroke="#c0392b" stroke-width="4"/>
+<circle cx="312.1" cy="421.5" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<text x="398" y="239" font-size="15" fill="#a5281b" text-anchor="middle" font-weight="700">시작: 정오</text>
+<text x="675" y="78" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">두 번째 해(88~176일)</text>
+<ellipse cx="644.2" cy="275" rx="150" ry="146.8" fill="none" stroke="#a9b6c4" stroke-width="1.8" stroke-dasharray="5 5"/>
+<circle cx="675.0" cy="275.0" r="20.0" fill="#ffd24a" stroke="#d98324" stroke-width="2" />
+<circle cx="794.2" cy="275.0" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M794.2 292.0A17 17 0 0 1 794.2 258.0Z" fill="#e9dcc3"/>
+<line x1="804.2" y1="275.0" x2="821.2" y2="275.0" stroke="#c0392b" stroke-width="4"/>
+<circle cx="823.2" cy="275.0" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="731.0" cy="155.3" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M746.4 162.5A17 17 0 0 1 715.7 148.1Z" fill="#e9dcc3"/>
+<line x1="734.9" y1="146.1" x2="741.4" y2="130.4" stroke="#c0392b" stroke-width="4"/>
+<circle cx="742.1" cy="128.5" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="614.1" cy="131.2" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M629.8 124.5A17 17 0 0 1 598.5 137.8Z" fill="#e9dcc3"/>
+<line x1="607.1" y1="124.1" x2="595.1" y2="112.1" stroke="#c0392b" stroke-width="4"/>
+<circle cx="593.6" cy="110.7" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="525.6" cy="185.1" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M534.4 170.5A17 17 0 0 1 516.8 199.6Z" fill="#e9dcc3"/>
+<line x1="516.4" y1="188.9" x2="500.7" y2="195.4" stroke="#c0392b" stroke-width="4"/>
+<circle cx="498.8" cy="196.2" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="494.2" cy="275.0" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M494.2 258.0A17 17 0 0 1 494.2 292.0Z" fill="#e9dcc3"/>
+<line x1="494.2" y1="285.0" x2="494.2" y2="302.0" stroke="#c0392b" stroke-width="4"/>
+<circle cx="494.2" cy="304.0" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="525.6" cy="364.9" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M516.8 350.4A17 17 0 0 1 534.4 379.5Z" fill="#e9dcc3"/>
+<line x1="534.8" y1="368.8" x2="550.6" y2="375.3" stroke="#c0392b" stroke-width="4"/>
+<circle cx="552.4" cy="376.0" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="614.1" cy="418.8" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M598.5 412.2A17 17 0 0 1 629.8 425.5Z" fill="#e9dcc3"/>
+<line x1="621.2" y1="411.8" x2="633.2" y2="399.7" stroke="#c0392b" stroke-width="4"/>
+<circle cx="634.7" cy="398.3" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<circle cx="731.0" cy="394.7" r="17.0" fill="#59626c" stroke="#333" stroke-width="1" />
+<path d="M715.7 401.9A17 17 0 0 1 746.4 387.5Z" fill="#e9dcc3"/>
+<line x1="727.2" y1="385.4" x2="720.7" y2="369.7" stroke="#c0392b" stroke-width="4"/>
+<circle cx="719.9" cy="367.9" r="4.5" fill="#c0392b" stroke="none" stroke-width="0" />
+<text x="828" y="239" font-size="15" fill="#a5281b" text-anchor="middle" font-weight="700">한밤중</text>
+<text x="450" y="480" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">붉은 깃대를 꽂은 곳은 한 해가 지나면 정오에서 한밤이 되고, 두 해가 지나야 다시 정오가 된다.</text>
+<text x="450" y="508" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">자전 59일, 공전 88일(3 대 2), 해가 떴다가 다시 뜨기까지 176일.</text>
+<text x="450" y="538" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">궤도의 눌린 정도와 태양이 비켜난 정도는 실제 비율로 계산했다. 행성과 태양의 크기는 과장했다.</text>
+</svg>

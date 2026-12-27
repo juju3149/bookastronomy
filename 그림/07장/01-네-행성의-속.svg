@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">네 행성과 달의 속</title><desc id="d">수성, 금성, 지구, 달, 화성을 같은 비율로 자른 단면과 쇠로 된 핵의 크기</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">반으로 갈라 보면: 쇠 핵의 몫이 다르다</text>
+<circle cx="105.0" cy="300.0" r="45.2" fill="#b9aea2" stroke="#5b4a3a" stroke-width="1.6" />
+<circle cx="105.0" cy="300.0" r="37.0" fill="#b0503a" stroke="#7d2f1e" stroke-width="1.4" />
+<circle cx="105.0" cy="300.0" r="18.5" fill="#f3c65b" stroke="#a8781a" stroke-width="1" />
+<text x="105" y="148" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">수성</text>
+<circle cx="275.0" cy="300.0" r="112.1" fill="#e7c27a" stroke="#5b4a3a" stroke-width="1.6" />
+<circle cx="275.0" cy="300.0" r="64.8" fill="#c98273" stroke="#7d2f1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="275" y="148" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">금성</text>
+<circle cx="525.0" cy="300.0" r="118.0" fill="#8fb3c9" stroke="#5b4a3a" stroke-width="1.6" />
+<circle cx="525.0" cy="300.0" r="64.5" fill="#b0503a" stroke="#7d2f1e" stroke-width="1.4" />
+<circle cx="525.0" cy="300.0" r="22.2" fill="#f3c65b" stroke="#a8781a" stroke-width="1" />
+<text x="525" y="148" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">지구</text>
+<circle cx="690.0" cy="300.0" r="32.2" fill="#cfd3d8" stroke="#5b4a3a" stroke-width="1.6" />
+<circle cx="690.0" cy="300.0" r="6.1" fill="#b0503a" stroke="#7d2f1e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="690" y="148" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">달</text>
+<circle cx="805.0" cy="300.0" r="62.8" fill="#d98b62" stroke="#5b4a3a" stroke-width="1.6" />
+<circle cx="805.0" cy="300.0" r="33.3" fill="#b0503a" stroke="#7d2f1e" stroke-width="1.4" />
+<circle cx="805.0" cy="300.0" r="11.4" fill="#f3c65b" stroke="#a8781a" stroke-width="1" />
+<text x="805" y="148" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">화성</text>
+<text x="105" y="452" font-size="22" fill="#a8431c" text-anchor="middle" font-weight="700">5.4</text>
+<text x="105" y="480" font-size="14.5" fill="#22313f" text-anchor="middle" font-weight="400">반지름의 약</text>
+<text x="105" y="499" font-size="14.5" fill="#22313f" text-anchor="middle" font-weight="400">80%가 쇠</text>
+<text x="275" y="452" font-size="22" fill="#a8431c" text-anchor="middle" font-weight="700">5.2</text>
+<text x="275" y="480" font-size="14.5" fill="#22313f" text-anchor="middle" font-weight="400">핵 크기는</text>
+<text x="275" y="499" font-size="14.5" fill="#22313f" text-anchor="middle" font-weight="400">아직 어림</text>
+<text x="525" y="452" font-size="22" fill="#a8431c" text-anchor="middle" font-weight="700">5.5</text>
+<text x="525" y="480" font-size="14.5" fill="#22313f" text-anchor="middle" font-weight="400">고체 속핵이</text>
+<text x="525" y="499" font-size="14.5" fill="#22313f" text-anchor="middle" font-weight="400">있다</text>
+<text x="690" y="452" font-size="22" fill="#a8431c" text-anchor="middle" font-weight="700">3.3</text>
+<text x="690" y="480" font-size="14.5" fill="#22313f" text-anchor="middle" font-weight="400">큰 쇠</text>
+<text x="690" y="499" font-size="14.5" fill="#22313f" text-anchor="middle" font-weight="400">핵이 없다</text>
+<text x="805" y="452" font-size="22" fill="#a8431c" text-anchor="middle" font-weight="700">3.9</text>
+<text x="805" y="480" font-size="14.5" fill="#22313f" text-anchor="middle" font-weight="400">속핵</text>
+<text x="805" y="499" font-size="14.5" fill="#22313f" text-anchor="middle" font-weight="400">발견(2025년)</text>
+<text x="450" y="95" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">숫자는 1세제곱센티미터의 무게(g). 물은 1, 보통 바위는 약 3, 쇠는 약 8이다.</text>
+<text x="450" y="538" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">행성과 핵의 크기는 실제 비율. 붉은색은 쇠 핵, 노란색은 고체 속핵, 점선은 크기가 불확실한 것이다.</text>
+</svg>

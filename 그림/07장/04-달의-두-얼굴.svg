@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">달의 두 얼굴</title><desc id="d">앞면은 껍질이 얇고 용암이 새어 나왔고 뒷면은 껍질이 두껍다</desc>
+<rect width="900" height="590" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">왜 바다는 앞면에만 있을까</text>
+<circle cx="70.0" cy="300.0" r="46.0" fill="#4d8fbf" stroke="#2c5f86" stroke-width="2" />
+<text x="70" y="372" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">지구</text>
+<path d="M122 285L240 262M122 300L236 300M122 315L240 338" stroke="#d9663a" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="180" y="236" font-size="15" fill="#b3421c" text-anchor="middle" font-weight="700">갓 태어난 지구의</text>
+<text x="180" y="256" font-size="15" fill="#b3421c" text-anchor="middle" font-weight="700">뜨거운 빛</text>
+<circle cx="450.0" cy="300.0" r="190.0" fill="#d9dce0" stroke="#7b828a" stroke-width="2" />
+<circle cx="436.0" cy="300.0" r="162.0" fill="#c98a5a" stroke="none" stroke-width="0" />
+<path d="M316 191A162 162 0 0 0 316 409A220 220 0 0 1 316 191Z" fill="#c0392b" opacity=".75"/>
+<path d="M306.4 174.1A191 191 0 0 0 272.6 229.2Q300.0 208.0 306.4 174.1Z" fill="#3d4650" stroke="#3d4650" stroke-width="5"/>
+<path d="M269.9 236.3A191 191 0 0 0 260.0 319.1Q275.3 278.9 269.9 236.3Z" fill="#3d4650" stroke="#3d4650" stroke-width="5"/>
+<path d="M262.1 334.2A191 191 0 0 0 290.2 404.7Q286.6 365.3 262.1 334.2Z" fill="#3d4650" stroke="#3d4650" stroke-width="5"/>
+<path d="M295.7 412.5A191 191 0 0 0 326.8 446.0Q321.2 420.0 295.7 412.5Z" fill="#3d4650" stroke="#3d4650" stroke-width="5"/>
+<text x="480" y="294" font-size="18" fill="#fff" text-anchor="middle" font-weight="700">맨틀</text>
+<text x="384" y="348" font-size="14.5" fill="#fff" text-anchor="start" font-weight="700">열을 내는 원소가</text>
+<text x="384" y="368" font-size="14.5" fill="#fff" text-anchor="start" font-weight="700">앞쪽에 몰렸다</text>
+<text x="270" y="525" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">앞면: 얇은 껍질, 바다 약 31%</text>
+<text x="640" y="525" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">뒷면: 두꺼운 껍질, 바다 약 1%</text>
+<text x="715" y="205" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">큰 운석이 부딪쳐도</text>
+<text x="715" y="226" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">껍질을 뚫지 못해</text>
+<text x="715" y="247" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">용암이 못 나왔다</text>
+<line x1="708.0" y1="232.0" x2="658.2" y2="258.7" stroke="#33475b" stroke-width="2.5"/>
+<polygon points="652.0,262.0 662.7,251.1 667.0,259.2" fill="#33475b"/>
+<text x="715" y="340" font-size="15" fill="#22313f" text-anchor="start" font-weight="700">달의 껍질</text>
+<text x="715" y="361" font-size="14.5" fill="#51606e" text-anchor="start" font-weight="400">(두께는 크게 과장)</text>
+<line x1="708.0" y1="340.0" x2="638.8" y2="323.6" stroke="#33475b" stroke-width="2.5"/>
+<polygon points="632.0,322.0 647.2,320.9 645.1,329.8" fill="#33475b"/>
+<text x="450" y="552" font-size="14.5" fill="#22313f" text-anchor="middle" font-weight="400">껍질이 왜 앞에서 얇아졌는지는 여러 설명이 다투고 있다. 그림은 그 가운데 지구의 열로 설명하는 쪽이다.</text>
+<text x="450" y="576" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 거리와 두께는 실제 비율이 아니다.</text>
+</svg>

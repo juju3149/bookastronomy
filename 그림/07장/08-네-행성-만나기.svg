@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">2027년 겨울, 네 행성을 모두 만나기</title><desc id="d">새벽 동남쪽의 금성, 저녁 서남쪽의 수성, 밤 동쪽의 화성 자리</desc>
+<rect width="900" height="560" rx="14" fill="#0f1b33"/>
+<text x="450" y="36" font-size="23" fill="#f4f7ff" text-anchor="middle" font-weight="700">2027년 1월과 2월, 서울에서 네 행성 만나기</text>
+<rect x="20" y="60" width="270" height="330" rx="8" fill="#20345c" stroke="#3a5080"/>
+<text x="155" y="88" font-size="17" fill="#ffd873" text-anchor="middle" font-weight="700">금성: 새벽 6시</text>
+<rect x="20" y="360" width="270" height="30" fill="#2b3a2c"/>
+<text x="155" y="381" font-size="15" fill="#d6e4d3" text-anchor="middle" font-weight="400">동남쪽 지평선</text>
+<line x1="54.0" y1="294.0" x2="284.0" y2="294.0" stroke="#3a5080" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="50" y="299" font-size="14" fill="#9fb4d8" text-anchor="end" font-weight="400">10도</text>
+<line x1="54.0" y1="228.0" x2="284.0" y2="228.0" stroke="#3a5080" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="50" y="233" font-size="14" fill="#9fb4d8" text-anchor="end" font-weight="400">20도</text>
+<line x1="54.0" y1="162.0" x2="284.0" y2="162.0" stroke="#3a5080" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="50" y="167" font-size="14" fill="#9fb4d8" text-anchor="end" font-weight="400">30도</text>
+<path d="M161.3 233.1L167.5 260.2L146.3 290.4" fill="none" stroke="#fff3c4" stroke-width="1.5" opacity=".6"/>
+<circle cx="161.3" cy="233.1" r="6.0" fill="#fff3c4" stroke="none" stroke-width="0" />
+<text x="172" y="225" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">1/4</text>
+<circle cx="167.5" cy="260.2" r="6.0" fill="#fff3c4" stroke="none" stroke-width="0" />
+<text x="179" y="252" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">1/22</text>
+<circle cx="146.3" cy="290.4" r="6.0" fill="#fff3c4" stroke="none" stroke-width="0" />
+<text x="157" y="307" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">2/15</text>
+<rect x="315" y="60" width="270" height="330" rx="8" fill="#20345c" stroke="#3a5080"/>
+<text x="450" y="88" font-size="17" fill="#ffd873" text-anchor="middle" font-weight="700">수성: 저녁 6시 30분</text>
+<rect x="315" y="360" width="270" height="30" fill="#2b3a2c"/>
+<text x="450" y="381" font-size="15" fill="#d6e4d3" text-anchor="middle" font-weight="400">서남서쪽 지평선</text>
+<line x1="349.0" y1="295.0" x2="579.0" y2="295.0" stroke="#3a5080" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="345" y="300" font-size="14" fill="#9fb4d8" text-anchor="end" font-weight="400">5도</text>
+<line x1="349.0" y1="230.0" x2="579.0" y2="230.0" stroke="#3a5080" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="345" y="235" font-size="14" fill="#9fb4d8" text-anchor="end" font-weight="400">10도</text>
+<line x1="349.0" y1="165.0" x2="579.0" y2="165.0" stroke="#3a5080" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="345" y="170" font-size="14" fill="#9fb4d8" text-anchor="end" font-weight="400">15도</text>
+<path d="M434.4 272.5L458.7 225.3L486.7 248.1" fill="none" stroke="#d9d4cc" stroke-width="1.5" opacity=".6"/>
+<circle cx="434.4" cy="272.5" r="6.0" fill="#d9d4cc" stroke="none" stroke-width="0" />
+<text x="445" y="264" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">1/28</text>
+<circle cx="458.7" cy="225.3" r="6.0" fill="#d9d4cc" stroke="none" stroke-width="0" />
+<text x="470" y="217" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">2/5</text>
+<circle cx="486.7" cy="248.1" r="6.0" fill="#d9d4cc" stroke="none" stroke-width="0" />
+<text x="498" y="240" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">2/10</text>
+<rect x="610" y="60" width="270" height="330" rx="8" fill="#0b1428" stroke="#3a5080"/>
+<text x="745" y="88" font-size="17" fill="#ffd873" text-anchor="middle" font-weight="700">화성: 밤 9시</text>
+<rect x="610" y="360" width="270" height="30" fill="#2b3a2c"/>
+<text x="745" y="381" font-size="15" fill="#d6e4d3" text-anchor="middle" font-weight="400">동쪽 지평선</text>
+<line x1="644.0" y1="294.0" x2="874.0" y2="294.0" stroke="#3a5080" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="640" y="299" font-size="14" fill="#9fb4d8" text-anchor="end" font-weight="400">10도</text>
+<line x1="644.0" y1="228.0" x2="874.0" y2="228.0" stroke="#3a5080" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="640" y="233" font-size="14" fill="#9fb4d8" text-anchor="end" font-weight="400">20도</text>
+<line x1="644.0" y1="162.0" x2="874.0" y2="162.0" stroke="#3a5080" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="640" y="167" font-size="14" fill="#9fb4d8" text-anchor="end" font-weight="400">30도</text>
+<path d="M726.4 331.2L766.9 237.1L813.3 131.5" fill="none" stroke="#ff9b73" stroke-width="1.5" opacity=".6"/>
+<circle cx="726.4" cy="331.2" r="6.0" fill="#ff9b73" stroke="none" stroke-width="0" />
+<text x="737" y="323" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">1/22</text>
+<circle cx="766.9" cy="237.1" r="6.0" fill="#ff9b73" stroke="none" stroke-width="0" />
+<text x="778" y="229" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">2/5</text>
+<circle cx="813.3" cy="131.5" r="6.0" fill="#ff9b73" stroke="none" stroke-width="0" />
+<text x="802" y="124" font-size="15" fill="#f4f7ff" text-anchor="end" font-weight="400">2/19</text>
+<text x="155" y="420" font-size="16" fill="#f4f7ff" text-anchor="middle" font-weight="700">아주 밝은 흰 별.</text>
+<text x="155" y="444" font-size="15" fill="#f4f7ff" text-anchor="middle" font-weight="400">1월 4일쯤 태양에서 가장 멀다</text>
+<text x="450" y="420" font-size="16" fill="#f4f7ff" text-anchor="middle" font-weight="700">낮고 어려운 상대.</text>
+<text x="450" y="444" font-size="15" fill="#f4f7ff" text-anchor="middle" font-weight="400">2월 5일 앞뒤 며칠이 좋은 때</text>
+<text x="745" y="420" font-size="16" fill="#f4f7ff" text-anchor="middle" font-weight="700">붉은 별.</text>
+<text x="745" y="444" font-size="15" fill="#f4f7ff" text-anchor="middle" font-weight="400">2월 19일쯤 가장 밝다</text>
+<text x="450" y="482" font-size="19" fill="#ffd873" text-anchor="middle" font-weight="700">네 번째 행성은 발밑에 있다.</text>
+<text x="450" y="512" font-size="16" fill="#ffb3a0" text-anchor="middle" font-weight="700">해가 진 뒤, 해가 뜨기 전에만 찾는다. 쌍안경은 해가 완전히 진 다음에만 든다.</text>
+<text x="450" y="542" font-size="14" fill="#9fb4d8" text-anchor="middle" font-weight="400">서울 기준으로 직접 계산했다. 높이는 지평선이 0도, 주먹 하나가 약 10도다.</text>
+</svg>
