@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">자석으로 찾은 바다</title><desc id="d">목성의 자기장이 뒤집힐 때 유로파의 자기장도 따라 뒤집히는 그림</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">나침반이 뒤집히면 짠 바다가 있다</text>
+<rect x="35" y="66" width="400" height="300" rx="10" fill="#0f1b33"/>
+<text x="235" y="94" font-size="16.5" fill="#f4f7ff" text-anchor="middle" font-weight="700">목성의 자석이 이쪽으로 기울었을 때</text>
+<line x1="59.0" y1="330.0" x2="86.1" y2="131.9" stroke="#5a75a8" stroke-width="2"/>
+<polygon points="87.0,125.0 89.6,140.0 80.5,138.8" fill="#5a75a8"/>
+<line x1="113.0" y1="330.0" x2="140.1" y2="131.9" stroke="#5a75a8" stroke-width="2"/>
+<polygon points="141.0,125.0 143.6,140.0 134.5,138.8" fill="#5a75a8"/>
+<line x1="167.0" y1="330.0" x2="194.1" y2="131.9" stroke="#5a75a8" stroke-width="2"/>
+<polygon points="195.0,125.0 197.6,140.0 188.5,138.8" fill="#5a75a8"/>
+<line x1="221.0" y1="330.0" x2="248.1" y2="131.9" stroke="#5a75a8" stroke-width="2"/>
+<polygon points="249.0,125.0 251.6,140.0 242.5,138.8" fill="#5a75a8"/>
+<line x1="275.0" y1="330.0" x2="302.1" y2="131.9" stroke="#5a75a8" stroke-width="2"/>
+<polygon points="303.0,125.0 305.6,140.0 296.5,138.8" fill="#5a75a8"/>
+<line x1="329.0" y1="330.0" x2="356.1" y2="131.9" stroke="#5a75a8" stroke-width="2"/>
+<polygon points="357.0,125.0 359.6,140.0 350.5,138.8" fill="#5a75a8"/>
+<line x1="383.0" y1="330.0" x2="410.1" y2="131.9" stroke="#5a75a8" stroke-width="2"/>
+<polygon points="411.0,125.0 413.6,140.0 404.5,138.8" fill="#5a75a8"/>
+<circle cx="235.0" cy="228.0" r="64.0" fill="#e8f1f7" stroke="#b9cad6" stroke-width="1.5" />
+<circle cx="235.0" cy="228.0" r="56.0" fill="#3a7fb5" stroke="none" stroke-width="0" />
+<circle cx="235.0" cy="228.0" r="45.0" fill="#a08468" stroke="none" stroke-width="0" />
+<line x1="239.0" y1="200.0" x2="232.0" y2="251.1" stroke="#ffb000" stroke-width="6"/>
+<polygon points="231.0,258.0 228.4,243.0 237.5,244.2" fill="#ffb000"/>
+<rect x="465" y="66" width="400" height="300" rx="10" fill="#0f1b33"/>
+<text x="665" y="94" font-size="16.5" fill="#f4f7ff" text-anchor="middle" font-weight="700">다섯 시간 반쯤 뒤, 저쪽으로 기울면</text>
+<line x1="489.0" y1="125.0" x2="516.1" y2="323.1" stroke="#5a75a8" stroke-width="2"/>
+<polygon points="517.0,330.0 510.5,316.2 519.6,315.0" fill="#5a75a8"/>
+<line x1="543.0" y1="125.0" x2="570.1" y2="323.1" stroke="#5a75a8" stroke-width="2"/>
+<polygon points="571.0,330.0 564.5,316.2 573.6,315.0" fill="#5a75a8"/>
+<line x1="597.0" y1="125.0" x2="624.1" y2="323.1" stroke="#5a75a8" stroke-width="2"/>
+<polygon points="625.0,330.0 618.5,316.2 627.6,315.0" fill="#5a75a8"/>
+<line x1="651.0" y1="125.0" x2="678.1" y2="323.1" stroke="#5a75a8" stroke-width="2"/>
+<polygon points="679.0,330.0 672.5,316.2 681.6,315.0" fill="#5a75a8"/>
+<line x1="705.0" y1="125.0" x2="732.1" y2="323.1" stroke="#5a75a8" stroke-width="2"/>
+<polygon points="733.0,330.0 726.5,316.2 735.6,315.0" fill="#5a75a8"/>
+<line x1="759.0" y1="125.0" x2="786.1" y2="323.1" stroke="#5a75a8" stroke-width="2"/>
+<polygon points="787.0,330.0 780.5,316.2 789.6,315.0" fill="#5a75a8"/>
+<line x1="813.0" y1="125.0" x2="840.1" y2="323.1" stroke="#5a75a8" stroke-width="2"/>
+<polygon points="841.0,330.0 834.5,316.2 843.6,315.0" fill="#5a75a8"/>
+<circle cx="665.0" cy="228.0" r="64.0" fill="#e8f1f7" stroke="#b9cad6" stroke-width="1.5" />
+<circle cx="665.0" cy="228.0" r="56.0" fill="#3a7fb5" stroke="none" stroke-width="0" />
+<circle cx="665.0" cy="228.0" r="45.0" fill="#a08468" stroke="none" stroke-width="0" />
+<line x1="661.0" y1="258.0" x2="668.0" y2="206.9" stroke="#ffb000" stroke-width="6"/>
+<polygon points="669.0,200.0 671.6,215.0 662.5,213.8" fill="#ffb000"/>
+<line x1="438.0" y1="215.0" x2="455.0" y2="215.0" stroke="#a8431c" stroke-width="4"/>
+<polygon points="462.0,215.0 447.5,219.6 447.5,210.4" fill="#a8431c"/>
+<line x1="60.0" y1="394.0" x2="100.0" y2="394.0" stroke="#5a75a8" stroke-width="3"/>
+<text x="110" y="399" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">목성의 자기장 가운데 뒤집히는 부분</text>
+<line x1="410.0" y1="394.0" x2="450.0" y2="394.0" stroke="#ffb000" stroke-width="6"/>
+<text x="460" y="399" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">유로파에 생긴 자기장. 늘 반대로 맞선다</text>
+<text x="450" y="436" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">쇠붙이 자석이라면 방향이 그대로일 것이다.</text>
+<text x="450" y="462" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">따라서 뒤집혔으니, 얼음 밑에 전기가 흐르는 층, 곧 짠물이 있다고 본다.</text>
+<text x="450" y="500" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">바위 핵, 바다, 얼음(흰 테)의 두께는 실제 비율이 아니다. 가운데의 쇠 핵은 뺐다.</text>
+<text x="450" y="524" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">목성은 유로파에서 볼 때 약 11시간에 한 바퀴를 돈다. 다섯 시간 반은 그 절반이다(계산).</text>
+</svg>

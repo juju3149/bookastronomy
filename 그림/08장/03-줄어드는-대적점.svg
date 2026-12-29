@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 630" width="900" height="630" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">줄어드는 대적점</title><desc id="d">1890년 무렵부터 2025년까지 대적점의 동서 길이와 지구의 지름</desc>
+<rect width="900" height="630" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">지구 세 개에서 지구 하나로</text>
+<ellipse cx="385.0" cy="109.6" rx="225.0" ry="31.6" fill="#c9593a" stroke="#8c2f1c" stroke-width="1.5" />
+<text x="146" y="116" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">19세기 말</text>
+<text x="624" y="116" font-size="17" fill="#a8431c" text-anchor="start" font-weight="700">약 41,000km</text>
+<ellipse cx="275.0" cy="179.9" rx="115.0" ry="24.7" fill="#c9593a" stroke="#8c2f1c" stroke-width="1.5" />
+<text x="146" y="186" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">1995년</text>
+<text x="404" y="186" font-size="17" fill="#a8431c" text-anchor="start" font-weight="700">20,950km</text>
+<ellipse cx="258.2" cy="241.3" rx="98.2" ry="22.7" fill="#c9593a" stroke="#8c2f1c" stroke-width="1.5" />
+<text x="146" y="247" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">2009년</text>
+<text x="370" y="247" font-size="17" fill="#a8431c" text-anchor="start" font-weight="700">17,900km</text>
+<ellipse cx="240.9" cy="298.8" rx="80.9" ry="20.7" fill="#c9593a" stroke="#8c2f1c" stroke-width="1.5" />
+<text x="146" y="305" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">2023년 초</text>
+<text x="336" y="305" font-size="17" fill="#a8431c" text-anchor="start" font-weight="700">14,750km</text>
+<ellipse cx="231.6" cy="353.9" rx="71.6" ry="20.3" fill="#c9593a" stroke="#8c2f1c" stroke-width="1.5" />
+<text x="146" y="360" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">2025년</text>
+<text x="317" y="360" font-size="17" fill="#a8431c" text-anchor="start" font-weight="700">약 13,000km</text>
+<circle cx="230.0" cy="470.2" r="70.0" fill="#4d8fbf" stroke="#2c5f86" stroke-width="1.5" />
+<circle cx="370.0" cy="470.2" r="70.0" fill="#4d8fbf" stroke="#2c5f86" stroke-width="1.5" />
+<circle cx="510.0" cy="470.2" r="70.0" fill="#4d8fbf" stroke="#2c5f86" stroke-width="1.5" />
+<text x="146" y="476" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">지구</text>
+<text x="596" y="476" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">한 개의 지름은 12,756km</text>
+<text x="450" y="606" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">동서 길이만 실제 비율이다. 남북 길이는 눌러 그렸다. 2025년 값은 경도 11.2도를 km로 바꾼 계산이다.</text>
+<text x="450" y="578" font-size="14.5" fill="#22313f" text-anchor="middle" font-weight="400">재는 사람과 방법에 따라 1,000km 넘게 달라지고, 90일쯤을 두고 늘었다 줄기도 한다.</text>
+</svg>

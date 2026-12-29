@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">네 거대 행성의 크기와 속</title><desc id="d">목성, 토성, 천왕성, 해왕성과 지구를 같은 비율로 그린 단면</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">가스 행성 둘, 얼음 행성 둘</text>
+<circle cx="150.0" cy="262.0" r="128.0" fill="#e3b98a" stroke="#5b4a3a" stroke-width="1.5" />
+<circle cx="150.0" cy="262.0" r="99.8" fill="#b8c4d6" stroke="none" stroke-width="1" />
+<circle cx="150.0" cy="262.0" r="51.2" fill="#8a5a3c" stroke="none" stroke-width="0" opacity="0.13"/>
+<circle cx="150.0" cy="262.0" r="42.7" fill="#8a5a3c" stroke="none" stroke-width="0" opacity="0.19"/>
+<circle cx="150.0" cy="262.0" r="34.1" fill="#8a5a3c" stroke="none" stroke-width="0" opacity="0.25"/>
+<circle cx="150.0" cy="262.0" r="25.6" fill="#8a5a3c" stroke="none" stroke-width="0" opacity="0.31"/>
+<circle cx="150.0" cy="262.0" r="17.1" fill="#8a5a3c" stroke="none" stroke-width="0" opacity="0.37"/>
+<circle cx="150.0" cy="262.0" r="8.5" fill="#8a5a3c" stroke="none" stroke-width="0" opacity="0.43"/>
+<text x="150" y="120" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">목성</text>
+<text x="150" y="430" font-size="20" fill="#a8431c" text-anchor="middle" font-weight="700">318배</text>
+<text x="150" y="458" font-size="18" fill="#22313f" text-anchor="middle" font-weight="400">1.3</text>
+<text x="150" y="484" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">가스 행성</text>
+<circle cx="415.0" cy="262.0" r="107.9" fill="#ecd59c" stroke="#5b4a3a" stroke-width="1.5" />
+<circle cx="415.0" cy="262.0" r="54.0" fill="#b8c4d6" stroke="none" stroke-width="1" />
+<circle cx="415.0" cy="262.0" r="48.6" fill="#8a5a3c" stroke="none" stroke-width="0" opacity="0.13"/>
+<circle cx="415.0" cy="262.0" r="40.5" fill="#8a5a3c" stroke="none" stroke-width="0" opacity="0.19"/>
+<circle cx="415.0" cy="262.0" r="32.4" fill="#8a5a3c" stroke="none" stroke-width="0" opacity="0.25"/>
+<circle cx="415.0" cy="262.0" r="24.3" fill="#8a5a3c" stroke="none" stroke-width="0" opacity="0.31"/>
+<circle cx="415.0" cy="262.0" r="16.2" fill="#8a5a3c" stroke="none" stroke-width="0" opacity="0.37"/>
+<circle cx="415.0" cy="262.0" r="8.1" fill="#8a5a3c" stroke="none" stroke-width="0" opacity="0.43"/>
+<text x="415" y="140" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">토성</text>
+<text x="415" y="430" font-size="20" fill="#a8431c" text-anchor="middle" font-weight="700">95배</text>
+<text x="415" y="458" font-size="18" fill="#22313f" text-anchor="middle" font-weight="400">0.7</text>
+<text x="415" y="484" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">가스 행성</text>
+<circle cx="630.0" cy="262.0" r="45.8" fill="#a9dcdc" stroke="#5b4a3a" stroke-width="1.5" />
+<circle cx="630.0" cy="262.0" r="32.0" fill="#6fa3c4" stroke="none" stroke-width="1" />
+<circle cx="630.0" cy="262.0" r="9.2" fill="#8a5a3c" stroke="none" stroke-width="0" />
+<text x="630" y="202" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">천왕성</text>
+<text x="630" y="430" font-size="20" fill="#a8431c" text-anchor="middle" font-weight="700">14배</text>
+<text x="630" y="458" font-size="18" fill="#22313f" text-anchor="middle" font-weight="400">1.3</text>
+<text x="630" y="484" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">얼음 행성</text>
+<circle cx="745.0" cy="262.0" r="44.3" fill="#a3d3de" stroke="#5b4a3a" stroke-width="1.5" />
+<circle cx="745.0" cy="262.0" r="31.0" fill="#6fa3c4" stroke="none" stroke-width="1" />
+<circle cx="745.0" cy="262.0" r="11.1" fill="#8a5a3c" stroke="none" stroke-width="0" />
+<text x="745" y="204" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">해왕성</text>
+<text x="745" y="430" font-size="20" fill="#a8431c" text-anchor="middle" font-weight="700">17배</text>
+<text x="745" y="458" font-size="18" fill="#22313f" text-anchor="middle" font-weight="400">1.6</text>
+<text x="745" y="484" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">얼음 행성</text>
+<circle cx="840.0" cy="262.0" r="11.4" fill="#4d8fbf" stroke="#2c5f86" stroke-width="1.5" />
+<text x="840" y="237" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">지구</text>
+<text x="840" y="430" font-size="20" fill="#a8431c" text-anchor="middle" font-weight="700">1</text>
+<text x="840" y="458" font-size="18" fill="#22313f" text-anchor="middle" font-weight="400">5.5</text>
+<text x="840" y="484" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">암석 행성</text>
+<text x="18" y="430" font-size="14.5" fill="#51606e" text-anchor="start" font-weight="400">무게</text>
+<text x="18" y="458" font-size="14.5" fill="#51606e" text-anchor="start" font-weight="400">밀도</text>
+<circle cx="118.0" cy="518.0" r="8.0" fill="#e3b98a" stroke="#5b4a3a" stroke-width="1" />
+<text x="133" y="523" font-size="14.5" fill="#22313f" text-anchor="start" font-weight="400">수소 기체와 액체</text>
+<circle cx="318.0" cy="518.0" r="8.0" fill="#b8c4d6" stroke="#5b4a3a" stroke-width="1" />
+<text x="333" y="523" font-size="14.5" fill="#22313f" text-anchor="start" font-weight="400">금속이 된 수소</text>
+<circle cx="518.0" cy="518.0" r="8.0" fill="#6fa3c4" stroke="#5b4a3a" stroke-width="1" />
+<text x="533" y="523" font-size="14.5" fill="#22313f" text-anchor="start" font-weight="400">물, 암모니아 등의 뜨거운 "얼음"</text>
+<circle cx="788.0" cy="518.0" r="8.0" fill="#8a5a3c" stroke="none" stroke-width="0" />
+<text x="803" y="523" font-size="14.5" fill="#22313f" text-anchor="start" font-weight="400">바위와 쇠</text>
+<text x="450" y="549" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">행성의 크기는 실제 비율. 속의 경계는 어림한 개념도다. 무게는 지구의 몇 배, 밀도는 1세제곱센티미터의 g.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">목성은 별이 되려면 얼마나 모자랄까</title><desc id="d">목성, 갈색왜성, 가장 작은 별, 태양의 무게와 크기를 견준 그림</desc>
+<rect width="900" height="520" rx="14" fill="#0f1b33"/>
+<text x="450" y="38" font-size="24" fill="#f4f7ff" text-anchor="middle" font-weight="700">목성을 75개 넘게 모아야 별 하나</text>
+<clipPath id="q"><rect x="0" y="60" width="900" height="290"/></clipPath>
+<circle cx="1120" cy="205" r="370" fill="#ffd24a" stroke="#d98324" stroke-width="3" clip-path="url(#q)"/>
+<circle cx="110.0" cy="205.0" r="37.0" fill="#e3b98a" stroke="#fff" stroke-width="1" />
+<text x="110" y="128" font-size="18" fill="#f4f7ff" text-anchor="middle" font-weight="700">목성</text>
+<text x="110" y="300" font-size="26" fill="#ffd873" text-anchor="middle" font-weight="700">1</text>
+<text x="110" y="376" font-size="16.5" fill="#f4f7ff" text-anchor="middle" font-weight="700">행성</text>
+<text x="110" y="402" font-size="14.5" fill="#c9d6ee" text-anchor="middle" font-weight="400">아무것도 타지 않는다</text>
+<circle cx="330.0" cy="205.0" r="36.0" fill="#9a4a34" stroke="#fff" stroke-width="1" />
+<text x="330" y="128" font-size="18" fill="#f4f7ff" text-anchor="middle" font-weight="700">갈색왜성</text>
+<text x="330" y="300" font-size="26" fill="#ffd873" text-anchor="middle" font-weight="700">13~75</text>
+<text x="330" y="376" font-size="16.5" fill="#f4f7ff" text-anchor="middle" font-weight="700">덜 자란 별</text>
+<text x="330" y="402" font-size="14.5" fill="#c9d6ee" text-anchor="middle" font-weight="400">무거운 수소만 잠깐 탄다</text>
+<circle cx="560.0" cy="205.0" r="38.0" fill="#e0643a" stroke="#fff" stroke-width="1" />
+<text x="560" y="128" font-size="18" fill="#f4f7ff" text-anchor="middle" font-weight="700">가장 가벼운 별</text>
+<text x="560" y="300" font-size="26" fill="#ffd873" text-anchor="middle" font-weight="700">75~80</text>
+<text x="560" y="376" font-size="16.5" fill="#f4f7ff" text-anchor="middle" font-weight="700">붉은 별</text>
+<text x="560" y="402" font-size="14.5" fill="#c9d6ee" text-anchor="middle" font-weight="400">수소가 오래오래 탄다</text>
+<text x="835" y="200" font-size="20" fill="#5a3a08" text-anchor="middle" font-weight="700">태양</text>
+<text x="828" y="300" font-size="26" fill="#5a3a08" text-anchor="middle" font-weight="700">약 1,000</text>
+<text x="800" y="376" font-size="16.5" fill="#f4f7ff" text-anchor="middle" font-weight="700">노란 별</text>
+<text x="800" y="402" font-size="14.5" fill="#c9d6ee" text-anchor="middle" font-weight="400">지름은 목성의 열 배쯤</text>
+<text x="450" y="446" font-size="18" fill="#f4f7ff" text-anchor="middle" font-weight="700">앞의 셋은 무게가 수십 배 다른데 크기는 비슷하다.</text>
+<text x="450" y="472" font-size="16" fill="#f4f7ff" text-anchor="middle" font-weight="400">무거워진 만큼 더 꽉 눌리기 때문이다.</text>
+<text x="450" y="503" font-size="14" fill="#9fb4d8" text-anchor="middle" font-weight="400">숫자는 목성을 1로 본 무게. 크기는 어림이고, 갈색왜성과 작은 별의 크기는 나이에 따라 조금씩 다르다.</text>
+</svg>

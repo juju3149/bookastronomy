@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">토성 고리의 열리고 닫힘</title><desc id="d">2025년부터 2038년까지 지구에서 본 고리의 기울기</desc>
+<rect width="900" height="500" rx="14" fill="#0f1b33"/>
+<text x="450" y="38" font-size="24" fill="#f4f7ff" text-anchor="middle" font-weight="700">고리는 약 15년마다 숨는다</text>
+<ellipse cx="95.0" cy="180.0" rx="33.0" ry="30.4" fill="#ecd59c" stroke="#b99a5a" stroke-width="1" />
+<line x1="22.4" y1="180.0" x2="167.6" y2="180.0" stroke="#efe0b0" stroke-width="1.2"/>
+<text x="95" y="262" font-size="16.5" fill="#f4f7ff" text-anchor="middle" font-weight="700">2025년 3월</text>
+<text x="95" y="288" font-size="18" fill="#ffd873" text-anchor="middle" font-weight="700">옆모습</text>
+<path d="M208.3 180A64.7 16.1 0 0 1 337.7 180" fill="none" stroke="#d9c48c" stroke-width="3.7"/>
+<path d="M225.2 180A47.9 11.9 0 0 1 320.9 180" fill="none" stroke="#efe0b0" stroke-width="4.7"/>
+<ellipse cx="273.0" cy="180.0" rx="33.0" ry="30.4" fill="#ecd59c" stroke="#b99a5a" stroke-width="1" />
+<path d="M208.3 180A64.7 16.1 0 0 0 337.7 180" fill="none" stroke="#d9c48c" stroke-width="3.7"/>
+<path d="M225.2 180A47.9 11.9 0 0 0 320.9 180" fill="none" stroke="#efe0b0" stroke-width="4.7"/>
+<text x="273" y="262" font-size="16.5" fill="#f4f7ff" text-anchor="middle" font-weight="700">2027년 8월</text>
+<text x="273" y="288" font-size="18" fill="#ffd873" text-anchor="middle" font-weight="700">14.4도</text>
+<path d="M386.3 180A64.7 25.3 0 0 1 515.7 180" fill="none" stroke="#d9c48c" stroke-width="5.8"/>
+<path d="M403.1 180A47.9 18.7 0 0 1 498.9 180" fill="none" stroke="#efe0b0" stroke-width="7.4"/>
+<ellipse cx="451.0" cy="180.0" rx="33.0" ry="30.4" fill="#ecd59c" stroke="#b99a5a" stroke-width="1" />
+<path d="M386.3 180A64.7 25.3 0 0 0 515.7 180" fill="none" stroke="#d9c48c" stroke-width="5.8"/>
+<path d="M403.1 180A47.9 18.7 0 0 0 498.9 180" fill="none" stroke="#efe0b0" stroke-width="7.4"/>
+<text x="451" y="262" font-size="16.5" fill="#f4f7ff" text-anchor="middle" font-weight="700">2029년 8월</text>
+<text x="451" y="288" font-size="18" fill="#ffd873" text-anchor="middle" font-weight="700">23도</text>
+<path d="M564.3 180A64.7 29.3 0 0 1 693.7 180" fill="none" stroke="#d9c48c" stroke-width="6.7"/>
+<path d="M581.1 180A47.9 21.6 0 0 1 676.9 180" fill="none" stroke="#efe0b0" stroke-width="8.6"/>
+<ellipse cx="629.0" cy="180.0" rx="33.0" ry="30.4" fill="#ecd59c" stroke="#b99a5a" stroke-width="1" />
+<path d="M564.3 180A64.7 29.3 0 0 0 693.7 180" fill="none" stroke="#d9c48c" stroke-width="6.7"/>
+<path d="M581.1 180A47.9 21.6 0 0 0 676.9 180" fill="none" stroke="#efe0b0" stroke-width="8.6"/>
+<text x="629" y="262" font-size="16.5" fill="#f4f7ff" text-anchor="middle" font-weight="700">2032년 5월</text>
+<text x="629" y="288" font-size="18" fill="#ffd873" text-anchor="middle" font-weight="700">26.9도</text>
+<text x="629" y="312" font-size="15" fill="#c9d6ee" text-anchor="middle" font-weight="400">가장 활짝</text>
+<ellipse cx="807.0" cy="180.0" rx="33.0" ry="30.4" fill="#ecd59c" stroke="#b99a5a" stroke-width="1" />
+<line x1="734.4" y1="180.0" x2="879.6" y2="180.0" stroke="#efe0b0" stroke-width="1.2"/>
+<text x="807" y="262" font-size="16.5" fill="#f4f7ff" text-anchor="middle" font-weight="700">2038년 10월</text>
+<text x="807" y="288" font-size="18" fill="#ffd873" text-anchor="middle" font-weight="700">옆모습</text>
+<text x="450" y="356" font-size="16.5" fill="#f4f7ff" text-anchor="middle" font-weight="700">토성이 29.5년에 한 바퀴를 도는 동안 기운 고리를 위에서 보고, 옆에서 보고, 아래에서 본다.</text>
+<text x="450" y="386" font-size="16" fill="#f4f7ff" text-anchor="middle" font-weight="400">옆에서 보면 너무 얇아 사라진 것처럼 보인다. 이것은 "없어지는" 것이 아니다.</text>
+<text x="450" y="428" font-size="17" fill="#ffd873" text-anchor="middle" font-weight="700">진짜로 없어지는 데는 1억~3억 년이 걸릴 것으로 어림한다.</text>
+<text x="450" y="470" font-size="14" fill="#9fb4d8" text-anchor="middle" font-weight="400">기울기 값으로 직접 그렸다. 위아래 방향과 고리 사이의 틈은 줄여서 나타냈다.</text>
+</svg>

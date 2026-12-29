@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">네 행성의 기울기와 자석</title><desc id="d">자전축과 자기장 축이 기운 정도</desc>
+<rect width="900" height="540" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">누운 행성, 비뚤어진 자석</text>
+<line x1="30.0" y1="215.0" x2="220.0" y2="215.0" stroke="#c9d2dc" stroke-width="1.5" stroke-dasharray="4 5"/>
+<circle cx="125.0" cy="215.0" r="60.0" fill="#e3b98a" stroke="#5b4a3a" stroke-width="1.5" />
+<line x1="120.3" y1="304.9" x2="129.7" y2="125.1" stroke="#33475b" stroke-width="4"/>
+<line x1="129.3" y1="133.1" x2="129.8" y2="124.1" stroke="#33475b" stroke-width="4"/>
+<polygon points="130.1,117.1 134.0,131.9 124.8,131.4" fill="#33475b"/>
+<line x1="118.5" y1="269.9" x2="143.2" y2="162.8" stroke="#c0392b" stroke-width="7"/>
+<text x="125" y="340" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">목성</text>
+<text x="125" y="368" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">자전축 3도</text>
+<text x="125" y="394" font-size="16.5" fill="#a5281b" text-anchor="middle" font-weight="700">자석 10도 비뚤</text>
+<line x1="247.0" y1="215.0" x2="437.0" y2="215.0" stroke="#c9d2dc" stroke-width="1.5" stroke-dasharray="4 5"/>
+<circle cx="342.0" cy="215.0" r="52.0" fill="#ecd59c" stroke="#5b4a3a" stroke-width="1.5" />
+<line x1="304.8" y1="288.1" x2="379.2" y2="141.9" stroke="#33475b" stroke-width="4"/>
+<line x1="375.6" y1="149.1" x2="379.7" y2="141.0" stroke="#33475b" stroke-width="4"/>
+<polygon points="382.9,134.8 380.3,149.9 372.2,145.7" fill="#33475b"/>
+<line x1="320.3" y1="257.6" x2="363.7" y2="172.4" stroke="#c0392b" stroke-width="7"/>
+<line x1="320.3" y1="257.6" x2="363.7" y2="172.4" stroke="#33475b" stroke-width="2.5"/>
+<text x="342" y="340" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">토성</text>
+<text x="342" y="368" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">자전축 27도</text>
+<text x="342" y="394" font-size="16.5" fill="#a5281b" text-anchor="middle" font-weight="700">자석 비뚤지 않음</text>
+<line x1="464.0" y1="215.0" x2="654.0" y2="215.0" stroke="#c9d2dc" stroke-width="1.5" stroke-dasharray="4 5"/>
+<circle cx="559.0" cy="215.0" r="38.0" fill="#a9dcdc" stroke="#5b4a3a" stroke-width="1.5" />
+<line x1="491.7" y1="205.5" x2="626.3" y2="224.5" stroke="#33475b" stroke-width="4"/>
+<line x1="618.4" y1="223.4" x2="627.3" y2="224.6" stroke="#33475b" stroke-width="4"/>
+<polygon points="634.3,225.6 619.2,228.1 620.5,219.0" fill="#33475b"/>
+<line x1="548.6" y1="248.7" x2="589.2" y2="196.7" stroke="#c0392b" stroke-width="7"/>
+<text x="559" y="340" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">천왕성</text>
+<text x="559" y="368" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">자전축 98도</text>
+<text x="559" y="394" font-size="16.5" fill="#a5281b" text-anchor="middle" font-weight="700">자석 60도 비뚤</text>
+<line x1="681.0" y1="215.0" x2="871.0" y2="215.0" stroke="#c9d2dc" stroke-width="1.5" stroke-dasharray="4 5"/>
+<circle cx="776.0" cy="215.0" r="37.0" fill="#a3d3de" stroke="#5b4a3a" stroke-width="1.5" />
+<line x1="743.5" y1="273.6" x2="808.5" y2="156.4" stroke="#33475b" stroke-width="4"/>
+<line x1="804.6" y1="163.4" x2="809.0" y2="155.5" stroke="#33475b" stroke-width="4"/>
+<polygon points="812.4,149.4 809.3,164.4 801.3,159.9" fill="#33475b"/>
+<line x1="748.6" y1="236.5" x2="807.3" y2="230.3" stroke="#c0392b" stroke-width="7"/>
+<text x="776" y="340" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">해왕성</text>
+<text x="776" y="368" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">자전축 29도</text>
+<text x="776" y="394" font-size="16.5" fill="#a5281b" text-anchor="middle" font-weight="700">자석 55도 비뚤</text>
+<line x1="250.0" y1="430.0" x2="290.0" y2="430.0" stroke="#33475b" stroke-width="4"/>
+<text x="300" y="435" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="400">자전축</text>
+<line x1="470.0" y1="430.0" x2="510.0" y2="430.0" stroke="#c0392b" stroke-width="7"/>
+<text x="520" y="435" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="400">자석(자기장 축)</text>
+<text x="450" y="472" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">천왕성은 누워서 돌아 극지방의 낮이 42년, 밤이 42년이다.</text>
+<text x="450" y="500" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">토성은 자석이 비뚤지 않아서 하루의 길이를 재기 어려웠다.</text>
+<text x="450" y="527" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">점선은 태양을 도는 길. 자석이 기운 쪽과 가운데에서 벗어난 정도는 대략 그렸다.</text>
+</svg>
