@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">혜성의 두 꼬리</title><desc id="d">태양을 도는 동안 꼬리가 늘 태양의 반대쪽을 가리키는 그림</desc>
+<rect width="900" height="650" rx="14" fill="#0f1b33"/>
+<text x="450" y="38" font-size="24" fill="#f4f7ff" text-anchor="middle" font-weight="700">꼬리는 뒤가 아니라 태양의 반대쪽으로</text>
+<path d="M676.6 426.7L670.4 431.5L664.0 436.2L657.4 440.6L650.5 445.0L643.4 449.1L636.0 453.1L628.5 456.9L620.8 460.6L612.9 464.0L604.8 467.3L596.6 470.3L588.2 473.2L579.6 475.9L570.9 478.4L562.1 480.7L553.2 482.7L544.2 484.6L535.1 486.2L525.9 487.6L516.7 488.8L507.4 489.8L498.0 490.6L488.6 491.2L479.2 491.5L469.8 491.6L460.4 491.5L451.0 491.2L441.6 490.6L432.2 489.8L422.9 488.8L413.7 487.6L404.5 486.2L395.4 484.6L386.4 482.7L377.5 480.7L368.7 478.4L360.0 475.9L351.4 473.2L343.0 470.3L334.8 467.3L326.7 464.0L318.8 460.6L311.1 456.9L303.6 453.1L296.2 449.1L289.1 445.0L282.2 440.6L275.6 436.2L269.2 431.5L263.0 426.7L257.0 421.8L251.4 416.7L246.0 411.6L240.8 406.2L236.0 400.8L231.4 395.3L227.1 389.6L223.1 383.9L219.5 378.0L216.1 372.1L213.0 366.1L210.3 360.1L207.8 353.9L205.7 347.8L203.9 341.5L202.4 335.3L201.3 329.0L200.5 322.7L200.0 316.3L199.8 310.0L200.0 303.7L200.5 297.3L201.3 291.0L202.4 284.7L203.9 278.5L205.7 272.2L207.8 266.1L210.3 259.9L213.0 253.9L216.1 247.9L219.5 242.0L223.1 236.1L227.1 230.4L231.4 224.7L236.0 219.2L240.8 213.8L246.0 208.4L251.4 203.3L257.0 198.2L263.0 193.3L269.2 188.5L275.6 183.8L282.2 179.4L289.1 175.0L296.2 170.9L303.6 166.9L311.1 163.1L318.8 159.4L326.7 156.0L334.8 152.7L343.0 149.7L351.4 146.8L360.0 144.1L368.7 141.6L377.5 139.3L386.4 137.3L395.4 135.4L404.5 133.8L413.7 132.4L422.9 131.2L432.2 130.2L441.6 129.4L451.0 128.8L460.4 128.5L469.8 128.4L479.2 128.5L488.6 128.8L498.0 129.4L507.4 130.2L516.7 131.2L525.9 132.4L535.1 133.8L544.2 135.4L553.2 137.3L562.1 139.3L570.9 141.6L579.6 144.1L588.2 146.8L596.6 149.7L604.8 152.7L612.9 156.0L620.8 159.4L628.5 163.1L636.0 166.9L643.4 170.9L650.5 175.0L657.4 179.4L664.0 183.8L670.4 188.5L676.6 193.3" fill="none" stroke="#5a75a8" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="270.0" cy="310.0" r="24.0" fill="#ffd24a" stroke="#d98324" stroke-width="2" />
+<text x="270" y="358" font-size="16" fill="#f4f7ff" text-anchor="middle" font-weight="700">태양</text>
+<line x1="624.7" y1="458.8" x2="648.6" y2="468.8" stroke="#8fc7ff" stroke-width="4"/>
+<path d="M624.7 458.8Q637.9 464.3 653.3 462.0Q635.2 462.8 624.7 458.8Z" fill="#f3e3b8" stroke="#f3e3b8" stroke-width="5" opacity=".85"/>
+<circle cx="624.7" cy="458.8" r="6.0" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="460.4" y1="491.5" x2="498.0" y2="527.4" stroke="#8fc7ff" stroke-width="4"/>
+<path d="M460.4 491.5Q481.1 511.2 511.6 520.1Q477.2 506.6 460.4 491.5Z" fill="#f3e3b8" stroke="#f3e3b8" stroke-width="5" opacity=".85"/>
+<circle cx="460.4" cy="491.5" r="6.0" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="278.9" y1="438.4" x2="285.4" y2="533.2" stroke="#8fc7ff" stroke-width="4"/>
+<path d="M278.9 438.4Q282.5 490.5 316.9 534.9Q283.2 479.3 278.9 438.4Z" fill="#f3e3b8" stroke="#f3e3b8" stroke-width="5" opacity=".85"/>
+<circle cx="278.9" cy="438.4" r="6.0" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="202.4" y1="284.7" x2="80.7" y2="239.2" stroke="#8fc7ff" stroke-width="4"/>
+<path d="M202.4 284.7Q135.5 259.7 95.6 302.5Q150.7 268.1 202.4 284.7Z" fill="#f3e3b8" stroke="#f3e3b8" stroke-width="5" opacity=".85"/>
+<circle cx="202.4" cy="284.7" r="6.0" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="314.9" y1="161.2" x2="343.8" y2="65.5" stroke="#8fc7ff" stroke-width="4"/>
+<path d="M314.9 161.2Q330.8 108.6 299.4 104.2Q325.3 121.9 314.9 161.2Z" fill="#f3e3b8" stroke="#f3e3b8" stroke-width="5" opacity=".85"/>
+<circle cx="314.9" cy="161.2" r="6.0" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="479.2" y1="128.5" x2="520.0" y2="93.1" stroke="#8fc7ff" stroke-width="4"/>
+<path d="M479.2 128.5Q501.7 109.0 488.4 100.2Q495.3 113.6 479.2 128.5Z" fill="#f3e3b8" stroke="#f3e3b8" stroke-width="5" opacity=".85"/>
+<circle cx="479.2" cy="128.5" r="6.0" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="660.7" y1="181.6" x2="685.4" y2="173.5" stroke="#8fc7ff" stroke-width="4"/>
+<path d="M660.7 181.6Q674.3 177.1 671.0 169.1Q670.7 177.9 660.7 181.6Z" fill="#f3e3b8" stroke="#f3e3b8" stroke-width="5" opacity=".85"/>
+<circle cx="660.7" cy="181.6" r="6.0" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="120.0" y1="556.0" x2="160.0" y2="556.0" stroke="#8fc7ff" stroke-width="4"/>
+<text x="172" y="561" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">푸른 꼬리: 전기를 띤 기체. 곧게 뻗는다</text>
+<line x1="520.0" y1="556.0" x2="560.0" y2="556.0" stroke="#f3e3b8" stroke-width="8"/>
+<text x="572" y="561" font-size="15" fill="#f4f7ff" text-anchor="start" font-weight="400">흰 꼬리: 먼지. 살짝 휜다</text>
+<line x1="578.2" y1="496.6" x2="525.1" y2="507.2" stroke="#ffd873" stroke-width="2.5"/>
+<polygon points="518.2,508.6 531.6,501.2 533.4,510.2" fill="#ffd873"/>
+<text x="592" y="505" font-size="15.5" fill="#ffd873" text-anchor="start" font-weight="700">들어올 때</text>
+<line x1="544.9" y1="119.6" x2="598.1" y2="130.2" stroke="#ffd873" stroke-width="2.5"/>
+<polygon points="604.9,131.6 589.8,133.3 591.6,124.3" fill="#ffd873"/>
+<text x="617" y="128" font-size="15.5" fill="#ffd873" text-anchor="start" font-weight="700">나갈 때는 꼬리가 앞장선다</text>
+<text x="450" y="596" font-size="16" fill="#f4f7ff" text-anchor="middle" font-weight="400">태양에 가까울수록 꼬리가 길다. 멀어지면 다시 얼어 꼬리가 없어진다.</text>
+<text x="450" y="628" font-size="14" fill="#9fb4d8" text-anchor="middle" font-weight="400">개념도. 핵과 꼬리의 크기, 휜 정도는 과장했다.</text>
+</svg>

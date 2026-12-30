@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">다트는 얼마나 밀었나</title><desc id="d">디모르포스의 한 바퀴가 11시간 55분에서 33분 줄어든 그림</desc>
+<rect width="900" height="500" rx="14" fill="#0f1b33"/>
+<text x="450" y="38" font-size="24" fill="#f4f7ff" text-anchor="middle" font-weight="700">달 하나를 33분 앞당긴 충돌</text>
+<ellipse cx="240.0" cy="250.0" rx="170.0" ry="120.0" fill="none" stroke="#8fa6cc" stroke-width="2" stroke-dasharray="7 6"/>
+<ellipse cx="233.0" cy="250.0" rx="156.0" ry="109.0" fill="none" stroke="#ffb08a" stroke-width="2.5" />
+<circle cx="240.0" cy="250.0" r="52.0" fill="#8d949c" stroke="#d4d9df" stroke-width="1.5" />
+<text x="240" y="256" font-size="15.5" fill="#fff" text-anchor="middle" font-weight="700">디디모스</text>
+<circle cx="399.0" cy="226.0" r="13.0" fill="#b9aea2" stroke="#fff" stroke-width="1" />
+<text x="392" y="196" font-size="15" fill="#f4f7ff" text-anchor="middle" font-weight="700">디모르포스</text>
+<line x1="472.0" y1="188.0" x2="424.1" y2="214.6" stroke="#ffd873" stroke-width="3.5"/>
+<polygon points="418.0,218.0 428.5,206.9 432.9,215.0" fill="#ffd873"/>
+<text x="462" y="176" font-size="16" fill="#ffd873" text-anchor="middle" font-weight="700">다트</text>
+<text x="240" y="404" font-size="14.5" fill="#9fb4d8" text-anchor="middle" font-weight="400">회색: 부딪히기 전, 주황: 부딪힌 뒤</text>
+<text x="520" y="130" font-size="16.5" fill="#f4f7ff" text-anchor="start" font-weight="700">파편 없이 밀기만 했다면</text>
+<rect x="520" y="142" width="50" height="26" rx="4" fill="#5a75a8"/>
+<text x="580" y="161" font-size="17" fill="#f4f7ff" text-anchor="start" font-weight="700">7분 짧아짐</text>
+<text x="520" y="214" font-size="16.5" fill="#f4f7ff" text-anchor="start" font-weight="700">실제로 잰 값</text>
+<rect x="520" y="226" width="238" height="26" rx="4" fill="#ffb08a"/>
+<text x="768" y="245" font-size="17" fill="#f4f7ff" text-anchor="start" font-weight="700">33분 짧아짐</text>
+<text x="520" y="320" font-size="17" fill="#ffd873" text-anchor="start" font-weight="700">차이는 튀어 나간 파편이 만들었다.</text>
+<text x="520" y="346" font-size="15.5" fill="#f4f7ff" text-anchor="start" font-weight="400">풍선에서 바람이 빠지며 풍선을 밀듯이,</text>
+<text x="520" y="369" font-size="15.5" fill="#f4f7ff" text-anchor="start" font-weight="400">뒤로 튄 돌이 소행성을 더 밀었다.</text>
+<text x="450" y="446" font-size="15.5" fill="#f4f7ff" text-anchor="middle" font-weight="400">한 바퀴는 11시간 55분에서 11시간 22분으로 줄었다. 태양을 도는 큰 길은 거의 그대로다.</text>
+<text x="450" y="476" font-size="14" fill="#9fb4d8" text-anchor="middle" font-weight="400">개념도. 두 천체의 거리와 길이 줄어든 정도는 과장했다.</text>
+</svg>

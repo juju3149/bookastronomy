@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">달보다 작은 것들</title><desc id="d">달, 명왕성, 에리스, 세레스의 크기와 소행성대 전체의 무게</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">소행성을 다 뭉쳐도 달의 3%</text>
+<circle cx="140.0" cy="190.0" r="105.0" fill="#cfd3d8" stroke="#5b6570" stroke-width="1.2" />
+<text x="140" y="320" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">달</text>
+<text x="140" y="344" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">3,474km</text>
+<circle cx="365.0" cy="190.0" r="71.8" fill="#d9b48a" stroke="#5b6570" stroke-width="1.2" />
+<text x="365" y="320" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">명왕성</text>
+<text x="365" y="344" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">2,377km</text>
+<circle cx="560.0" cy="190.0" r="70.3" fill="#dfe3e8" stroke="#5b6570" stroke-width="1.2" />
+<text x="560" y="320" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">에리스</text>
+<text x="560" y="344" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">2,326km</text>
+<circle cx="720.0" cy="190.0" r="28.4" fill="#8d949c" stroke="#5b6570" stroke-width="1.2" />
+<text x="720" y="320" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">세레스</text>
+<text x="720" y="344" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">약 940km</text>
+<circle cx="835.0" cy="190.0" r="1.4" fill="#8d949c" stroke="#5b6570" stroke-width="1.2" />
+<text x="835" y="320" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">진주시만 한 것</text>
+<text x="835" y="344" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">약 25km</text>
+<text x="140" y="68" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">지구의 위성</text>
+<text x="462" y="98" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">카이퍼대와 그 너머</text>
+<text x="720" y="140" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">소행성대에서 가장 큼</text>
+<line x1="60.0" y1="372.0" x2="840.0" y2="372.0" stroke="#d4dbe3" stroke-width="1.5"/>
+<text x="60" y="404" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">무게</text>
+<rect x="120" y="388" width="700" height="22" rx="4" fill="#cfd3d8"/>
+<rect x="120" y="388" width="21" height="22" fill="#a8431c"/>
+<text x="480" y="405" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">달의 무게</text>
+<text x="120" y="434" font-size="15" fill="#a8431c" text-anchor="start" font-weight="700">소행성대 전체(이 가운데 39%가 세레스 하나)</text>
+<text x="450" y="478" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">지름과 막대의 길이는 실제 비율. 1801년에 찾은 세레스는 한동안 행성으로 불렸다.</text>
+</svg>

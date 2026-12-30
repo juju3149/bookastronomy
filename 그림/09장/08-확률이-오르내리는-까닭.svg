@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">확률이 올랐다가 0이 되는 까닭</title><desc id="d">지나갈 자리의 폭이 좁아지면서 지구가 그 안에 있다가 벗어나는 그림</desc>
+<rect width="900" height="500" rx="14" fill="#0f1b33"/>
+<text x="450" y="38" font-size="24" fill="#f4f7ff" text-anchor="middle" font-weight="700">위험해진 것이 아니라 또렷해진 것</text>
+<rect x="32" y="66" width="256" height="300" rx="10" fill="#0b1428" stroke="#3a5080"/>
+<text x="160" y="96" font-size="18" fill="#ffd873" text-anchor="middle" font-weight="700">처음</text>
+<ellipse cx="160.0" cy="220.0" rx="117.5" ry="15.0" fill="#ffb08a" stroke="none" stroke-width="0" opacity=".6"/>
+<circle cx="160.0" cy="220.0" r="13.0" fill="#4d8fbf" stroke="#fff" stroke-width="1.5" />
+<text x="160" y="278" font-size="24" fill="#f4f7ff" text-anchor="middle" font-weight="700">1%쯤</text>
+<text x="160" y="312" font-size="15" fill="#c9d6ee" text-anchor="middle" font-weight="400">폭이 넓어 지구의 몫이 작다</text>
+<text x="160" y="340" font-size="14" fill="#9fb4d8" text-anchor="middle" font-weight="400">주황: 지나갈 만한 자리</text>
+<rect x="322" y="66" width="256" height="300" rx="10" fill="#0b1428" stroke="#3a5080"/>
+<text x="450" y="96" font-size="18" fill="#ffd873" text-anchor="middle" font-weight="700">며칠 뒤</text>
+<ellipse cx="469.8" cy="220.0" rx="44.0" ry="11.0" fill="#ffb08a" stroke="none" stroke-width="0" opacity=".6"/>
+<circle cx="450.0" cy="220.0" r="13.0" fill="#4d8fbf" stroke="#fff" stroke-width="1.5" />
+<text x="450" y="278" font-size="24" fill="#f4f7ff" text-anchor="middle" font-weight="700">3.1%</text>
+<text x="450" y="312" font-size="15" fill="#c9d6ee" text-anchor="middle" font-weight="400">폭이 줄어 지구의 몫이 커졌다</text>
+<text x="450" y="340" font-size="14" fill="#9fb4d8" text-anchor="middle" font-weight="400">주황: 지나갈 만한 자리</text>
+<rect x="612" y="66" width="256" height="300" rx="10" fill="#0b1428" stroke="#3a5080"/>
+<text x="740" y="96" font-size="18" fill="#ffd873" text-anchor="middle" font-weight="700">더 잰 뒤</text>
+<ellipse cx="795.8" cy="220.0" rx="15.0" ry="6.0" fill="#ffb08a" stroke="none" stroke-width="0" opacity=".6"/>
+<circle cx="740.0" cy="220.0" r="13.0" fill="#4d8fbf" stroke="#fff" stroke-width="1.5" />
+<text x="740" y="278" font-size="24" fill="#f4f7ff" text-anchor="middle" font-weight="700">거의 0</text>
+<text x="740" y="312" font-size="15" fill="#c9d6ee" text-anchor="middle" font-weight="400">폭이 더 줄자 지구가 벗어났다</text>
+<text x="740" y="340" font-size="14" fill="#9fb4d8" text-anchor="middle" font-weight="400">주황: 지나갈 만한 자리</text>
+<text x="450" y="406" font-size="18" fill="#ffd873" text-anchor="middle" font-weight="700">소행성의 길은 처음부터 하나였다. 바뀐 것은 우리가 아는 정도다.</text>
+<text x="450" y="440" font-size="14.5" fill="#f4f7ff" text-anchor="middle" font-weight="400">2024 YR4의 최고값 3.1%는 실제 발표값이고, 처음의 값과 띠의 폭은 원리를 보이려고 정한 것이다.</text>
+<text x="450" y="470" font-size="14" fill="#9fb4d8" text-anchor="middle" font-weight="400">개념도. 파란 점은 지구.</text>
+</svg>
