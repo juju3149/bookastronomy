@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">우주의 거리 사다리</title><desc id="d">레이더, 시차, 세페이드가 이어지는 계단</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">아래 칸이 위 칸을 받친다: 거리의 사다리</text>
+<rect x="45" y="320" width="195" height="110" rx="8" fill="#9fb4c8"/>
+<text x="142" y="352" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">레이더</text>
+<text x="142" y="378" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">태양계 안</text>
+<text x="142" y="402" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">전파가 돌아오는 시간</text>
+<rect x="250" y="245" width="195" height="185" rx="8" fill="#8fb8e0"/>
+<text x="347" y="277" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">연주시차</text>
+<text x="347" y="303" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">약 3만 광년까지</text>
+<text x="347" y="327" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">지구가 도는 길이 자</text>
+<rect x="455" y="170" width="195" height="260" rx="8" fill="#e8c46a"/>
+<text x="552" y="202" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">세페이드</text>
+<text x="552" y="228" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">약 6천만 광년까지</text>
+<text x="552" y="252" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">깜빡이는 시간이 자</text>
+<rect x="660" y="95" width="195" height="335" rx="8" fill="#d8b0c8"/>
+<text x="757" y="127" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">더 먼 자</text>
+<text x="757" y="153" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">은하와 은하 사이</text>
+<text x="757" y="177" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">15장과 16장에서</text>
+<text x="450" y="462" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">세페이드의 진짜 밝기는 시차로 잰 가까운 세페이드에서 배웠다.</text>
+<text x="450" y="488" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">아래 칸이 어긋나면 위 칸도 모두 어긋난다.</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">연주시차</title><desc id="d">지구가 태양을 도는 동안 가까운 별이 먼 별을 배경으로 옮겨 보인다</desc>
+<rect width="900" height="560" rx="14" fill="#0f1b33"/>
+<text x="450" y="38" font-size="24" fill="#f4f7ff" text-anchor="middle" font-weight="700">두 눈을 번갈아 감듯이: 연주시차</text>
+<ellipse cx="110.0" cy="265.0" rx="26.0" ry="95.0" fill="none" stroke="#4f6fa8" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="110.0" cy="265.0" r="13.0" fill="#ffd873" stroke="none" stroke-width="0" />
+<text x="110" y="300" font-size="15" fill="#f4f7ff" text-anchor="middle" font-weight="400">태양</text>
+<circle cx="110.0" cy="170.0" r="8.0" fill="#7fd0ff" stroke="none" stroke-width="0" />
+<text x="110" y="154" font-size="16" fill="#bfe4ff" text-anchor="middle" font-weight="700">1월의 지구</text>
+<line x1="118.0" y1="172.1" x2="790.0" y2="349.4" stroke="#ffb08a" stroke-width="2"/>
+<circle cx="790.0" cy="349.4" r="7.0" fill="none" stroke="#ffb08a" stroke-width="2.5" />
+<circle cx="110.0" cy="360.0" r="8.0" fill="#7fd0ff" stroke="none" stroke-width="0" />
+<text x="110" y="390" font-size="16" fill="#bfe4ff" text-anchor="middle" font-weight="700">7월의 지구</text>
+<line x1="118.0" y1="357.9" x2="790.0" y2="180.6" stroke="#ffb08a" stroke-width="2"/>
+<circle cx="790.0" cy="180.6" r="7.0" fill="none" stroke="#ffb08a" stroke-width="2.5" />
+<line x1="123.0" y1="265.0" x2="461.0" y2="265.0" stroke="#6b7fa8" stroke-width="1.5" stroke-dasharray="4 5"/>
+<circle cx="470.0" cy="265.0" r="9.0" fill="#ffb08a" stroke="none" stroke-width="0" />
+<text x="470" y="243" font-size="17" fill="#f4f7ff" text-anchor="middle" font-weight="700">가까운 별</text>
+<circle cx="778.3" cy="127.1" r="1.6" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="768.6" cy="113.9" r="1.6" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="860.2" cy="378.2" r="2.1" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="776.6" cy="283.2" r="1.4" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="770.7" cy="128.2" r="1.3" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="861.3" cy="388.4" r="2.1" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="846.1" cy="159.6" r="1.4" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="825.2" cy="353.5" r="2.2" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="855.6" cy="121.2" r="1.8" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="830.6" cy="272.1" r="1.2" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="806.8" cy="122.2" r="2.3" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="853.9" cy="287.1" r="1.4" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="859.1" cy="296.1" r="2.2" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="851.8" cy="273.0" r="1.6" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="821.9" cy="245.2" r="1.2" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="786.6" cy="382.5" r="1.1" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="755.6" cy="315.5" r="1.4" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="814.2" cy="259.6" r="1.5" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="869.7" cy="160.4" r="1.6" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="774.3" cy="317.8" r="1.4" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="792.7" cy="358.9" r="1.4" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="817.0" cy="415.6" r="1.1" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="757.4" cy="172.4" r="2.1" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="823.9" cy="175.5" r="1.5" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="771.3" cy="255.2" r="1.1" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="833.7" cy="412.5" r="2.3" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="838.2" cy="435.6" r="1.0" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="784.7" cy="437.8" r="2.1" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="799.3" cy="429.6" r="1.9" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="848.2" cy="195.6" r="1.3" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="803.3" cy="139.1" r="1.5" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="865.4" cy="209.3" r="1.0" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="755.4" cy="151.0" r="2.1" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="793.5" cy="194.5" r="1.1" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="867.8" cy="242.6" r="1.3" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="757.1" cy="109.9" r="1.2" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="831.2" cy="143.9" r="1.1" fill="#e8efff" stroke="none" stroke-width="0" />
+<circle cx="808.9" cy="179.7" r="2.4" fill="#e8efff" stroke="none" stroke-width="0" />
+<text x="800" y="76" font-size="16" fill="#9fb4d8" text-anchor="middle" font-weight="400">아주 먼 별들</text>
+<text x="776" y="258" font-size="16" fill="#ffd2bb" text-anchor="end" font-weight="400">이만큼</text>
+<text x="776" y="280" font-size="16" fill="#ffd2bb" text-anchor="end" font-weight="400">옮겨 보인다</text>
+<line x1="790.0" y1="188.0" x2="790.0" y2="342.0" stroke="#ffb08a" stroke-width="1.5" stroke-dasharray="3 4"/>
+<path d="M370 265A100 100 0 0 1 373.3 239.5" fill="none" stroke="#ffd873" stroke-width="3"/>
+<text x="358" y="257" font-size="16" fill="#ffd873" text-anchor="end" font-weight="700">시차</text>
+<text x="450" y="478" font-size="17" fill="#f4f7ff" text-anchor="middle" font-weight="400">시차가 1초각이면 거리는 1파섹, 약 3.26광년이다. 시차가 절반이면 거리는 두 배다.</text>
+<text x="450" y="506" font-size="16" fill="#ffd873" text-anchor="middle" font-weight="400">1초각은 1도의 3,600분의 1. 24mm 동전을 약 5km 밖에서 본 크기다.</text>
+<text x="450" y="536" font-size="15" fill="#9fb4d8" text-anchor="middle" font-weight="400">개념도. 각을 수십만 배 부풀려 그렸다.</text>
+</svg>

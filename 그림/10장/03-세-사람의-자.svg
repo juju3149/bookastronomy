@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">세 사람이 잰 첫 별의 거리</title><desc id="d">1830년대의 시차와 오늘날의 시차 비교</desc>
+<rect width="900" height="420" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">190년 전의 자와 오늘의 자</text>
+<line x1="250.0" y1="78.0" x2="250.0" y2="330.0" stroke="#dfe5ec" stroke-width="1.5"/>
+<text x="250" y="352" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">0</text>
+<line x1="370.0" y1="78.0" x2="370.0" y2="330.0" stroke="#dfe5ec" stroke-width="1.5"/>
+<text x="370" y="352" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">0.25</text>
+<line x1="490.0" y1="78.0" x2="490.0" y2="330.0" stroke="#dfe5ec" stroke-width="1.5"/>
+<text x="490" y="352" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">0.5</text>
+<line x1="610.0" y1="78.0" x2="610.0" y2="330.0" stroke="#dfe5ec" stroke-width="1.5"/>
+<text x="610" y="352" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">0.75</text>
+<line x1="730.0" y1="78.0" x2="730.0" y2="330.0" stroke="#dfe5ec" stroke-width="1.5"/>
+<text x="730" y="352" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1</text>
+<line x1="850.0" y1="78.0" x2="850.0" y2="330.0" stroke="#dfe5ec" stroke-width="1.5"/>
+<text x="850" y="352" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1.25</text>
+<text x="550" y="376" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">시차(초각). 오른쪽일수록 가까운 별이다.</text>
+<text x="30" y="113" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">베셀 (1838년)</text>
+<text x="30" y="137" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">백조자리 61</text>
+<line x1="391.1" y1="105.0" x2="410.3" y2="105.0" stroke="#c0492f" stroke-width="4"/>
+<line x1="391.1" y1="97.0" x2="391.1" y2="113.0" stroke="#c0492f" stroke-width="3"/>
+<line x1="410.3" y1="97.0" x2="410.3" y2="113.0" stroke="#c0492f" stroke-width="3"/>
+<circle cx="400.7" cy="105.0" r="8.0" fill="#c0492f" stroke="none" stroke-width="0" />
+<circle cx="387.3" cy="133.0" r="8.0" fill="#2b6cb0" stroke="none" stroke-width="0" />
+<text x="30" y="193" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">스트루베 (1837년)</text>
+<text x="30" y="217" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">직녀성</text>
+<line x1="283.6" y1="185.0" x2="336.4" y2="185.0" stroke="#c0492f" stroke-width="4"/>
+<line x1="283.6" y1="177.0" x2="283.6" y2="193.0" stroke="#c0492f" stroke-width="3"/>
+<line x1="336.4" y1="177.0" x2="336.4" y2="193.0" stroke="#c0492f" stroke-width="3"/>
+<circle cx="310.0" cy="185.0" r="8.0" fill="#c0492f" stroke="none" stroke-width="0" />
+<circle cx="312.4" cy="213.0" r="8.0" fill="#2b6cb0" stroke="none" stroke-width="0" />
+<text x="30" y="273" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">헨더슨 (1839년)</text>
+<text x="30" y="297" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">알파 센타우리</text>
+<line x1="701.2" y1="265.0" x2="816.4" y2="265.0" stroke="#c0492f" stroke-width="4"/>
+<line x1="701.2" y1="257.0" x2="701.2" y2="273.0" stroke="#c0492f" stroke-width="3"/>
+<line x1="816.4" y1="257.0" x2="816.4" y2="273.0" stroke="#c0492f" stroke-width="3"/>
+<circle cx="758.8" cy="265.0" r="8.0" fill="#c0492f" stroke="none" stroke-width="0" />
+<circle cx="612.4" cy="293.0" r="8.0" fill="#2b6cb0" stroke="none" stroke-width="0" />
+<circle cx="330.0" cy="401.0" r="7.0" fill="#c0492f" stroke="none" stroke-width="0" />
+<text x="345" y="406" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">그때의 값과 오차</text>
+<circle cx="510.0" cy="401.0" r="7.0" fill="#2b6cb0" stroke="none" stroke-width="0" />
+<text x="525" y="406" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">오늘날의 값</text>
+</svg>

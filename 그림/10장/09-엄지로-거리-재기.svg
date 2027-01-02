@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">엄지손가락으로 거리 재기</title><desc id="d">눈 사이와 팔 길이의 비로 먼 것의 거리를 잰다</desc>
+<rect width="900" height="440" rx="14" fill="#ffffff"/>
+<text x="450" y="38" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">엄지 하나로 거리 재기</text>
+<circle cx="90.0" cy="185.0" r="9.0" fill="#33475b" stroke="none" stroke-width="0" />
+<circle cx="90.0" cy="245.0" r="9.0" fill="#33475b" stroke="none" stroke-width="0" />
+<text x="90" y="162" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">왼쪽 눈</text>
+<text x="90" y="275" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">오른쪽 눈</text>
+<rect x="291" y="199" width="18" height="32" rx="9" fill="#e8b48c" stroke="#a8704a" stroke-width="2"/>
+<text x="300" y="185" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">엄지</text>
+<line x1="98.0" y1="186.1" x2="790.0" y2="285.0" stroke="#c0492f" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="98.0" y1="243.9" x2="790.0" y2="145.0" stroke="#c0492f" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="790.0" y1="123.0" x2="790.0" y2="307.0" stroke="#5a8f5a" stroke-width="5"/>
+<circle cx="790.0" cy="145.0" r="8.0" fill="#c0492f" stroke="none" stroke-width="0" />
+<circle cx="790.0" cy="285.0" r="8.0" fill="#c0492f" stroke="none" stroke-width="0" />
+<text x="774" y="211" font-size="16" fill="#c0492f" text-anchor="end" font-weight="700">엄지가 건너뛴 폭</text>
+<text x="774" y="234" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">(집 한 채면 약 10m)</text>
+<text x="790" y="333" font-size="16" fill="#3d6b3d" text-anchor="middle" font-weight="700">먼 산기슭</text>
+<line x1="195.0" y1="338.0" x2="293.0" y2="338.0" stroke="#33475b" stroke-width="2"/>
+<polygon points="300.0,338.0 285.5,342.6 285.5,333.4" fill="#33475b"/>
+<line x1="195.0" y1="338.0" x2="97.0" y2="338.0" stroke="#33475b" stroke-width="2"/>
+<polygon points="90.0,338.0 104.5,333.4 104.5,342.6" fill="#33475b"/>
+<text x="195" y="362" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">팔 길이: 눈 사이의 약 10배</text>
+<text x="450" y="398" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">거리 = 건너뛴 폭 × 10</text>
+<text x="450" y="426" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 지구가 도는 길의 양끝이 두 눈이 되면 별까지 잴 수 있다.</text>
+</svg>
